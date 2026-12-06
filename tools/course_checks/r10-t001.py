@@ -102,6 +102,13 @@ def self_test() -> None:
         failed_as_expected = True
     assert failed_as_expected, "Expected check_expected to raise AssertionError on failure fixture"
 
+    wrong_line_failed = False
+    try:
+        check_expected(success_entries, {"https://example.com/docs#part-2": {"line": 999}})
+    except AssertionError:
+        wrong_line_failed = True
+    assert wrong_line_failed, "Expected check_expected to raise AssertionError on wrong line number"
+
     real_entries = parse_entries(TARGET_FILE.read_text(encoding="utf-8"))
     check_expected(real_entries, SELECTED_ENTRIES)
     print("SELF-TEST PASSED")
