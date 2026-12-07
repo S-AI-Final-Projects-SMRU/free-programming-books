@@ -1,0 +1,30 @@
+# R10-T001 Checker (`r10-t001.py`)
+
+Minimal Python 3 standard-library parser and self-test checker for `casts/free-podcasts-screencasts-es.md`.
+
+## Selected Entries
+
+| Line | Category | Display Name | URL | Metadata |
+| --- | --- | --- | --- | --- |
+| 15 | Bases de Datos | Conceptos fundamentales: Bases de datos relacionales | https://www.youtube.com/playlist?list=PLzSFZWTjelbJ01UciHPAWTqUFWesoGr9A | Programación y más (screencast) |
+| 20 | Ciencia de Datos | BigDateame | https://open.spotify.com/show/0aikWOJmQMglEmbmbHqv4q | Iker Gómez García (podcast) |
+| 21 | Ciencia de Datos | DataFuturologyEspanol | https://podcasts.apple.com/es/podcast/data-futurology-espa%C3%B1ol/id1523527265 | Felipe Flores (podcast) |
+
+## Usage
+
+Run the self-test (exits non-zero on assertion failure):
+
+```bash
+python3 tools/course_checks/r10-t001.py --self-test
+```
+
+Print the extracted selected entries as JSON:
+
+```bash
+python3 tools/course_checks/r10-t001.py
+```
+
+## Fixtures
+
+- `fixtures/r10-t001-success.md`: Verifies that `### Index` links and fenced-code fake links are ignored, URL `#fragment` parts are preserved, and source line numbers are retained.
+- `fixtures/r10-t001-failure.md`: Verifies that malformed/non-URL entries are rejected and failing assertions produce a non-zero exit.
