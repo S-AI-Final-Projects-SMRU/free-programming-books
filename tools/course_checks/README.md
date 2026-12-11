@@ -1,0 +1,44 @@
+# R10-T002 Checker (`r10-t002.py`)
+
+Bounded redirect verification parser and self-test checker for `casts/free-podcasts-screencasts-ru.md` (`### Информационные технологии и безопасность`).
+
+## Selected Entries
+
+| Line | Section | Title | Current URL | Original URL & Verification Outcome |
+| --- | --- | --- | --- | --- |
+| 24 | Информационные технологии и безопасность | Квант безопасности | `https://soundcloud.com/nikita-remezov` | Unchanged (`https://soundcloud.com/nikita-remezov`): automated curl and browser checks timed out on the local network; kept per "no removal on single automated failure". |
+| 25 | Информационные технологии и безопасность | LinkMeUp | `https://linkmeup.ru` | Updated from `http://linkmeup.ru`: plain HTTP hit a local network 403 filter, while `https://linkmeup.ru` serves HTTP 200 (`Домашняя - linkmeup`, HSTS `max-age=63072000`, canonical `https://linkmeup.ru/`), verified in browser and curl (`CONTRIBUTING.md` prefers `https`). |
+| 26 | Информационные технологии и безопасность | Noise Security Bit | `https://podster.fm/podcasts/noisebit` | Updated from `https://noisebit.podster.fm`: `301` permanent redirect to `https://podster.fm/podcasts/noisebit` (`200 OK`, active podcast page), verified in browser and curl. |
+
+## Behavior
+
+- Scopes markdown parsing to `casts/free-podcasts-screencasts-ru.md` and section `### Информационные технологии и безопасность` (ignoring `### Index`, fenced code blocks, and other sections) while retaining 1-based source line numbers.
+- Resolves redirects with a bounded request budget (`max_requests = 5`) and distinguishes `ok` (`200`), `moved` (`301`/`308` -> `200`), `temporary_redirect` (`302`/`303`/`307` -> `200`), `redirect_loop`, `timeout`, `transient_failure` (`429`/`5xx`/network errors), `login_wall` (`401`/`403`/login endpoints), and `budget_exceeded`.
+- Never recommends deleting a resource on a single automated failure (`keep_pending_manual_review`).
+- Live mode (`--live`) checks only the fixed 3 selected entries sequentially (`concurrency = 1`, `timeout = 8.0s`) and records `final_url` and `observed_on`.
+
+## Usage
+
+Run the offline self-test (exits non-zero on assertion failure):
+
+```bash
+python3 tools/course_checks/r10-t002.py --self-test
+```
+
+Print the offline fixture and target-entry report JSON:
+
+```bash
+python3 tools/course_checks/r10-t002.py
+```
+
+Run the bounded live check on the 3 selected entries:
+
+```bash
+python3 tools/course_checks/r10-t002.py --live
+```
+
+## Fixtures
+
+- `fixtures/r10-t002-success.md`: Verifies scoped parsing (ignores `### Index`, fenced code blocks, and out-of-scope sections), 1-based line retention, `200` (`ok`), and `301 -> 200` (`moved`).
+- `fixtures/r10-t002-failure.md`: Verifies classification of `redirect_loop`, `timeout`, `transient_failure`, `login_wall`, and `budget_exceeded` without recommending removal.
+- `fixtures/r10-t002-responses.json`: Deterministic offline hop responses for the success and failure fixtures.
