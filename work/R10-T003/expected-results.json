@@ -1,0 +1,83 @@
+{
+  "target_file": "books/free-programming-books-sk.md",
+  "selected_entries": [
+    {
+      "line": 15,
+      "section": "Language Agnostic",
+      "subsection": "Právo",
+      "name": "Zodpovednosť na internete",
+      "url": "https://knihy.nic.cz",
+      "normalized_url": "https://knihy.nic.cz",
+      "metadata": "Zodpovednosť na internete (PDF)"
+    },
+    {
+      "line": 20,
+      "section": "Language Agnostic",
+      "subsection": "Všeobecné programovanie",
+      "name": "Malá kniha programovania",
+      "url": "https://greenie.elist.sk/knihy/html/mala-kniha-programovania.html",
+      "normalized_url": "https://greenie.elist.sk/knihy/html/mala-kniha-programovania.html",
+      "metadata": "Stanislav Hoferek (HTML)"
+    },
+    {
+      "line": 25,
+      "section": "Operačné systémy",
+      "subsection": "",
+      "name": "Linux ako niečo navyše",
+      "url": "https://greenie.elist.sk/knihy/linux-ako-nieco-navyse.pdf",
+      "normalized_url": "https://greenie.elist.sk/knihy/linux-ako-nieco-navyse.pdf",
+      "metadata": "Stanislav Hoferek (PDF)"
+    }
+  ],
+  "checked_entries_count": 5,
+  "entries": [
+    {
+      "line": 15,
+      "section": "Language Agnostic",
+      "subsection": "Právo",
+      "name": "Zodpovednosť na internete",
+      "url": "https://knihy.nic.cz",
+      "normalized_url": "https://knihy.nic.cz",
+      "metadata": "Zodpovednosť na internete (PDF)"
+    },
+    {
+      "line": 20,
+      "section": "Language Agnostic",
+      "subsection": "Všeobecné programovanie",
+      "name": "Malá kniha programovania",
+      "url": "https://greenie.elist.sk/knihy/html/mala-kniha-programovania.html",
+      "normalized_url": "https://greenie.elist.sk/knihy/html/mala-kniha-programovania.html",
+      "metadata": "Stanislav Hoferek (HTML)"
+    },
+    {
+      "line": 25,
+      "section": "Operačné systémy",
+      "subsection": "",
+      "name": "Linux ako niečo navyše",
+      "url": "https://greenie.elist.sk/knihy/linux-ako-nieco-navyse.pdf",
+      "normalized_url": "https://greenie.elist.sk/knihy/linux-ako-nieco-navyse.pdf",
+      "metadata": "Stanislav Hoferek (PDF)"
+    },
+    {
+      "line": 26,
+      "section": "Operačné systémy",
+      "subsection": "",
+      "name": "Linuxové distribúcie",
+      "url": "https://greenie.elist.sk/knihy/linuxove-distribucie.pdf",
+      "normalized_url": "https://greenie.elist.sk/knihy/linuxove-distribucie.pdf",
+      "metadata": "Stanislav Hoferek (PDF)"
+    },
+    {
+      "line": 33,
+      "section": "Python",
+      "subsection": "Django",
+      "name": "Príručka k Django Girls",
+      "url": "https://tutorial.djangogirls.org/sk/",
+      "normalized_url": "https://tutorial.djangogirls.org/sk",
+      "metadata": "(1.11) (HTML) *( :construction: in process)*"
+    }
+  ],
+  "duplicate_groups": [],
+  "proposed_pairs": [],
+  "catalogue_correction_needed": false
+}
