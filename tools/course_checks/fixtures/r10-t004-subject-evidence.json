@@ -1,0 +1,26 @@
+{
+  "https://archive.org/details/CSikhiyeiUrduByAjnabiii": {
+    "actual_subject": "C++ programming tutorial in Urdu",
+    "actual_category": "C++",
+    "source": "Internet Archive metadata: 'C++ Sikhiyei ( Urdu) By Ajnabiii' — 'C++ full in Urdu. Very best informative book'",
+    "observed_on": "2026-12-12"
+  },
+  "https://www.eislamicbook.com/html-in-urdu-complete-tutorial-learning-book/": {
+    "actual_subject": "HTML tutorial book in Urdu",
+    "actual_category": "HTML",
+    "source": "Title and Urdu programming book catalogue metadata ('HTML In Urdu Complete Tutorial Learning Book' by Abid Bashir); live URL returned 301 -> 404 on 2026-12-12 and is preserved per no-removal-on-single-failure rule",
+    "observed_on": "2026-12-12"
+  },
+  "https://example.org/cpp-for-python-devs": {
+    "actual_subject": "C++ language guide aimed at developers with Python experience",
+    "actual_category": "C++",
+    "source": "Offline fixture subject metadata",
+    "observed_on": "2026-12-12"
+  },
+  "https://example.org/learn-python-step-by-step": {
+    "actual_subject": "Python programming fundamentals (syntax, data structures, and scripting)",
+    "actual_category": "Python",
+    "source": "Offline fixture subject metadata: 'Learn Python Step by Step'",
+    "observed_on": "2026-12-12"
+  }
+}
