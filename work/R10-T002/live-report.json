@@ -1,0 +1,76 @@
+{
+  "target_file": "casts/free-podcasts-screencasts-ru.md",
+  "target_section": "Информационные технологии и безопасность",
+  "concurrency": 1,
+  "timeout_seconds": 8.0,
+  "max_requests_budget": 5,
+  "observed_on": "2026-12-11",
+  "results": [
+    {
+      "line": 24,
+      "section": "Информационные технологии и безопасность",
+      "name": "Квант безопасности",
+      "url": "https://soundcloud.com/nikita-remezov",
+      "status": "transient_failure",
+      "final_url": "https://soundcloud.com/nikita-remezov",
+      "requests_used": 0,
+      "chain": [],
+      "observed_on": "2026-12-11",
+      "error": "<urlopen error _ssl.c:1064: The handshake operation timed out>",
+      "recommendation": {
+        "action": "keep_pending_manual_review",
+        "official_url": null,
+        "observed_on": "2026-12-11",
+        "reason": "Network/TLS error encountered; keep pending manual review."
+      }
+    },
+    {
+      "line": 25,
+      "section": "Информационные технологии и безопасность",
+      "name": "LinkMeUp",
+      "url": "https://linkmeup.ru",
+      "status": "ok",
+      "final_url": "https://linkmeup.ru",
+      "requests_used": 1,
+      "chain": [
+        {
+          "hop": 1,
+          "url": "https://linkmeup.ru",
+          "status_code": 200,
+          "location": null
+        }
+      ],
+      "observed_on": "2026-12-11",
+      "recommendation": {
+        "action": "keep",
+        "official_url": "https://linkmeup.ru",
+        "observed_on": "2026-12-11",
+        "reason": "URL returned HTTP 200 OK directly."
+      }
+    },
+    {
+      "line": 26,
+      "section": "Информационные технологии и безопасность",
+      "name": "Noise Security Bit",
+      "url": "https://podster.fm/podcasts/noisebit",
+      "status": "ok",
+      "final_url": "https://podster.fm/podcasts/noisebit",
+      "requests_used": 1,
+      "chain": [
+        {
+          "hop": 1,
+          "url": "https://podster.fm/podcasts/noisebit",
+          "status_code": 200,
+          "location": null
+        }
+      ],
+      "observed_on": "2026-12-11",
+      "recommendation": {
+        "action": "keep",
+        "official_url": "https://podster.fm/podcasts/noisebit",
+        "observed_on": "2026-12-11",
+        "reason": "URL returned HTTP 200 OK directly."
+      }
+    }
+  ]
+}
