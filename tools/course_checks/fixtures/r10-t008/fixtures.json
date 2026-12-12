@@ -1,0 +1,69 @@
+{
+  "target_file": "more/free-programming-interactive-tutorials-ru.md",
+  "selected_entries": [
+    {
+      "line": 14,
+      "section": "Веб-разработка",
+      "title": "Учитесь веб-разработке бесплатно!",
+      "url": "http://codenamecrud.ru"
+    },
+    {
+      "line": 15,
+      "section": "Веб-разработка",
+      "title": "Open source воркшопы",
+      "url": "https://nodeschool.io/ru"
+    },
+    {
+      "line": 20,
+      "section": "Облачные вычисления",
+      "title": "Microsoft Certified: Azure Fundamentals",
+      "url": "https://docs.microsoft.com/ru-ru/learn/certifications/azure-fundamentals/"
+    }
+  ],
+  "cases": [
+    {
+      "id": "valid-selected-subset",
+      "description": "Valid Russian and English entries with proper spacing, heading hierarchy, and Russian collation order",
+      "markdown": "### Index\n\n* [Веб-разработка](#веб-разработка)\n* [Облачные вычисления](#облачные-вычисления)\n\n\n### Веб-разработка\n\n* [Учитесь веб-разработке бесплатно!](http://codenamecrud.ru)\n* [Open source воркшопы](https://nodeschool.io/ru)\n\n\n### Облачные вычисления\n\n* [Microsoft Certified: Azure Fundamentals](https://docs.microsoft.com/ru-ru/learn/certifications/azure-fundamentals/) - Microsoft\n",
+      "expected_valid": true,
+      "expected_error_lines": [],
+      "expected_error_codes": []
+    },
+    {
+      "id": "malformed-space-in-link",
+      "description": "Malformed Markdown link with space between ] and ( on line 9",
+      "markdown": "### Index\n\n* [Веб-разработка](#веб-разработка)\n\n\n### Веб-разработка\n\n* [Учитесь веб-разработке бесплатно!](http://codenamecrud.ru)\n* [Open source воркшопы] (https://nodeschool.io/ru)\n",
+      "expected_valid": false,
+      "expected_error_lines": [9],
+      "expected_error_codes": ["MALFORMED_LINK"]
+    },
+    {
+      "id": "malformed-heading-hierarchy",
+      "description": "Subsection #### used without parent ### or invalid ## heading on line 6",
+      "markdown": "### Index\n\n* [Веб-разработка](#веб-разработка)\n\n\n## Веб-разработка\n\n* [Учитесь веб-разработке бесплатно!](http://codenamecrud.ru)\n",
+      "expected_valid": false,
+      "expected_error_lines": [6],
+      "expected_error_codes": ["INVALID_HEADING_LEVEL"]
+    },
+    {
+      "id": "out-of-order-entries",
+      "description": "Latin entry placed before Cyrillic entry in Веб-разработка section (violates Russian collation order)",
+      "markdown": "### Index\n\n* [Веб-разработка](#веб-разработка)\n\n\n### Веб-разработка\n\n* [Open source воркшопы](https://nodeschool.io/ru)\n* [Учитесь веб-разработке бесплатно!](http://codenamecrud.ru)\n",
+      "expected_valid": false,
+      "expected_error_lines": [9],
+      "expected_error_codes": ["OUT_OF_ORDER"],
+      "expected_proposed_order": [
+        "Учитесь веб-разработке бесплатно!",
+        "Open source воркшопы"
+      ]
+    },
+    {
+      "id": "bad-section-spacing",
+      "description": "Only 1 empty line instead of 2 before ### Облачные вычисления on line 11",
+      "markdown": "### Index\n\n* [Веб-разработка](#веб-разработка)\n* [Облачные вычисления](#облачные-вычисления)\n\n\n### Веб-разработка\n\n* [Учитесь веб-разработке бесплатно!](http://codenamecrud.ru)\n\n### Облачные вычисления\n\n* [Microsoft Certified: Azure Fundamentals](https://docs.microsoft.com/ru-ru/learn/certifications/azure-fundamentals/) - Microsoft\n",
+      "expected_valid": false,
+      "expected_error_lines": [11],
+      "expected_error_codes": ["SECTION_SPACING"]
+    }
+  ]
+}
