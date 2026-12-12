@@ -77,3 +77,26 @@ python3 tools/course_checks/r10-t004.py --live
 - `fixtures/r10-t004-success.md`: Verifies scoped parsing (ignores `### Index`, fenced code blocks, and `### Python`), 1-based line retention, valid anchor-stripped headings, and preservation of keyword-containing titles (`C++ for Python Developers`, `HTML5 and JavaScript Primer`) without keyword-only reclassification.
 - `fixtures/r10-t004-failure.md`: Verifies detection of repeated headings (`HTML` at lines 18 and 23), misplaced headings (`C++` after `Python`, plus `### Index` order mismatch), and a deliberately misplaced entry (`Learn Python Step by Step` at line 20 under `HTML`) with a proposed move citing its actual subject.
 - `fixtures/r10-t004-subject-evidence.json`: Deterministic offline subject evidence for the selected target entries and fixture test cases.
+# R10-T006 Course Checker (`courses/free-courses-si.md`)
+
+Offline-first parser and validator for the selected Sinhala course entries in `courses/free-courses-si.md`.
+
+## Selected Entries
+
+- **Data Structures and Algorithms | Sinhala** — `https://www.youtube.com/playlist?list=PL495mke12zYDIwsabzb61OLdBpg3QDcXg`
+- **Deep Learning Tutorial | Sinhala** — `https://www.youtube.com/playlist?list=PL495mke12zYBLz2j_RoYbIltaYxvaTd9k`
+- **Machine Learning Tutorial | Sinhala** — `https://www.youtube.com/playlist?list=PL495mke12zYDHN9ONfcal1eQfo8VqmOgu`
+
+## Usage
+
+Run offline self-tests (exits non-zero on any assertion failure):
+
+```bash
+python3 tools/course_checks/r10-t006.py --self-test
+```
+
+Optionally save the JSON report:
+
+```bash
+python3 tools/course_checks/r10-t006.py --self-test --output work/R10-T006/self_test_report.json
+```
