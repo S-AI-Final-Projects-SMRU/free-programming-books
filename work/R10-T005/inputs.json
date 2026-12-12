@@ -1,0 +1,13 @@
+{
+  "target_file": "courses/free-courses-ta.md",
+  "target_sections": ["AI", "Android"],
+  "selected_urls": [
+    "https://www.youtube.com/playlist?list=PLLHRrAfRqTbPbodOKyV6QeEOMx8KaBiSm",
+    "https://www.youtube.com/playlist?list=PLMn73l82HB5B9oMtKeAexWVdXLRL_BChV",
+    "https://youtube.com/playlist?list=PL4unWLKFsZfcGBja19mrwodNm6AyzZk2B"
+  ],
+  "fixtures": [
+    "tools/course_checks/fixtures/r10_t005/valid_entries.md",
+    "tools/course_checks/fixtures/r10_t005/missing_field.md"
+  ]
+}
