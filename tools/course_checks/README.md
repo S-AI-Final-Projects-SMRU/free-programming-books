@@ -1,0 +1,44 @@
+# R10-T004 Checker (`r10-t004.py`)
+
+Category-placement and heading-consistency checker and self-test for `books/free-programming-books-ur.md` (scoped to `### <a id="cplusplus"></a>C++` and `### HTML`).
+
+## Selected Entries
+
+| Line | Heading Line | Category | Title | URL | Metadata | Verification Outcome |
+| --- | --- | --- | --- | --- | --- | --- |
+| 10 | 8 | C++ | C++ Sikhiyei (Urdu) | `https://archive.org/details/CSikhiyeiUrduByAjnabiii` | `Ajnabiii (PDF, HTML)&rlm;` | Valid placement: Internet Archive metadata confirms `"C++ full in Urdu. Very best informative book"`. |
+| 15 | 13 | HTML | HTML In Urdu Complete Tutorial Learning Book | `https://www.eislamicbook.com/html-in-urdu-complete-tutorial-learning-book/` | `Abid Bashir (Translated)&rlm;` | Valid category (`HTML`) for an Urdu HTML tutorial book by Abid Bashir. Note: live request on `2026-12-12` redirected (`301` -> `https://eislamicbook.com/...`) to a missing page (`404`); kept unchanged per "no removal on single automated failure" and category-consistency scope. |
+
+## Behavior
+
+- Scopes entry mapping to `books/free-programming-books-ur.md` and target sections `C++` and `HTML` (ignoring `### Index` bullets, fenced code blocks, and out-of-scope sections) while retaining 1-based source line numbers.
+- Strips inline `<a id="..."></a>` heading anchors to normalize category names (`### <a id="cplusplus"></a>C++` -> `C++`) while keeping raw headings and anchor IDs.
+- Flags repeated headings (`###` across the file and `####` within a section) and misplaced headings (alphabetical order violations, orphan `####` subsections, `### Index` appearing after content sections, or `### Index` vs. body order mismatches).
+- Checks entry placement using explicit `subject_evidence` records (`r10-t004-subject-evidence.json`) rather than reclassifying entries solely from title keywords; proposed moves cite the resource's actual subject.
+- Optional `--live` mode checks only the 2 fixed selected entries sequentially (`concurrency = 1`, `timeout = 8.0s`) without modifying or removing any entry on a single failure.
+
+## Usage
+
+Run the offline self-test (exits non-zero on assertion failure):
+
+```bash
+python3 tools/course_checks/r10-t004.py --self-test
+```
+
+Print the offline target and fixture report JSON:
+
+```bash
+python3 tools/course_checks/r10-t004.py
+```
+
+Run the bounded live metadata inspection on the 2 selected entries:
+
+```bash
+python3 tools/course_checks/r10-t004.py --live
+```
+
+## Fixtures
+
+- `fixtures/r10-t004-success.md`: Verifies scoped parsing (ignores `### Index`, fenced code blocks, and `### Python`), 1-based line retention, valid anchor-stripped headings, and preservation of keyword-containing titles (`C++ for Python Developers`, `HTML5 and JavaScript Primer`) without keyword-only reclassification.
+- `fixtures/r10-t004-failure.md`: Verifies detection of repeated headings (`HTML` at lines 18 and 23), misplaced headings (`C++` after `Python`, plus `### Index` order mismatch), and a deliberately misplaced entry (`Learn Python Step by Step` at line 20 under `HTML`) with a proposed move citing its actual subject.
+- `fixtures/r10-t004-subject-evidence.json`: Deterministic offline subject evidence for the selected target entries and fixture test cases.
