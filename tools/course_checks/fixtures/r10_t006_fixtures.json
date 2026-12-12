@@ -1,0 +1,40 @@
+{
+  "description": "Offline fixture suite for R10-T006 (courses/free-courses-si.md)",
+  "cases": [
+    {
+      "name": "valid_selected_entries",
+      "lines": [
+        "### Algorithms & Data Structures",
+        "* [Data Structures and Algorithms \\| Sinhala](https://www.youtube.com/playlist?list=PL495mke12zYDIwsabzb61OLdBpg3QDcXg) - CodePRO LK",
+        "### Artificial Intelligence",
+        "* [Deep Learning Tutorial \\| Sinhala](https://www.youtube.com/playlist?list=PL495mke12zYBLz2j_RoYbIltaYxvaTd9k) - CodePRO LK",
+        "* [Machine Learning Tutorial \\| Sinhala](https://www.youtube.com/playlist?list=PL495mke12zYDHN9ONfcal1eQfo8VqmOgu) - CodePRO LK"
+      ],
+      "expected_valid": 3,
+      "expected_invalid": 0
+    },
+    {
+      "name": "malformed_rows",
+      "lines": [
+        "### Algorithms & Data Structures",
+        "* [Missing URL]() - Author",
+        "* Unbracketed Title https://example.com - Author",
+        "- [Wrong Bullet](https://example.com) - Author",
+        "* [](https://example.com) - Empty Title",
+        "* [FTP Scheme](ftp://example.com/file) - Author"
+      ],
+      "expected_valid": 0,
+      "expected_invalid": 5
+    },
+    {
+      "name": "unusual_url_characters",
+      "lines": [
+        "### Artificial Intelligence",
+        "* [Query & Underscore](https://www.youtube.com/playlist?list=PL495mke12zYBLz2j_RoYbIltaYxvaTd9k&feature=shared) - CodePRO LK",
+        "* [Percent Encoded & Fragment](https://example.com/course%20one/intro?q=a+b&v=1#top) - Author"
+      ],
+      "expected_valid": 2,
+      "expected_invalid": 0
+    }
+  ]
+}
