@@ -1,0 +1,173 @@
+{
+  "passed": true,
+  "fixtures": [
+    {
+      "name": "valid_selected_entries",
+      "expected_valid": 3,
+      "actual_valid": 3,
+      "expected_invalid": 0,
+      "actual_invalid": 0,
+      "passed": true,
+      "results": [
+        {
+          "line_number": 2,
+          "section": "Algorithms & Data Structures",
+          "raw_line": "* [Data Structures and Algorithms \\| Sinhala](https://www.youtube.com/playlist?list=PL495mke12zYDIwsabzb61OLdBpg3QDcXg) - CodePRO LK",
+          "valid": true,
+          "title": "Data Structures and Algorithms | Sinhala",
+          "url": "https://www.youtube.com/playlist?list=PL495mke12zYDIwsabzb61OLdBpg3QDcXg",
+          "author": "CodePRO LK",
+          "error": null
+        },
+        {
+          "line_number": 4,
+          "section": "Artificial Intelligence",
+          "raw_line": "* [Deep Learning Tutorial \\| Sinhala](https://www.youtube.com/playlist?list=PL495mke12zYBLz2j_RoYbIltaYxvaTd9k) - CodePRO LK",
+          "valid": true,
+          "title": "Deep Learning Tutorial | Sinhala",
+          "url": "https://www.youtube.com/playlist?list=PL495mke12zYBLz2j_RoYbIltaYxvaTd9k",
+          "author": "CodePRO LK",
+          "error": null
+        },
+        {
+          "line_number": 5,
+          "section": "Artificial Intelligence",
+          "raw_line": "* [Machine Learning Tutorial \\| Sinhala](https://www.youtube.com/playlist?list=PL495mke12zYDHN9ONfcal1eQfo8VqmOgu) - CodePRO LK",
+          "valid": true,
+          "title": "Machine Learning Tutorial | Sinhala",
+          "url": "https://www.youtube.com/playlist?list=PL495mke12zYDHN9ONfcal1eQfo8VqmOgu",
+          "author": "CodePRO LK",
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "malformed_rows",
+      "expected_valid": 0,
+      "actual_valid": 0,
+      "expected_invalid": 5,
+      "actual_invalid": 5,
+      "passed": true,
+      "results": [
+        {
+          "line_number": 2,
+          "section": "Algorithms & Data Structures",
+          "raw_line": "* [Missing URL]() - Author",
+          "valid": false,
+          "title": null,
+          "url": null,
+          "author": null,
+          "error": "Malformed markdown list entry"
+        },
+        {
+          "line_number": 3,
+          "section": "Algorithms & Data Structures",
+          "raw_line": "* Unbracketed Title https://example.com - Author",
+          "valid": false,
+          "title": null,
+          "url": null,
+          "author": null,
+          "error": "Malformed markdown list entry"
+        },
+        {
+          "line_number": 4,
+          "section": "Algorithms & Data Structures",
+          "raw_line": "- [Wrong Bullet](https://example.com) - Author",
+          "valid": false,
+          "title": null,
+          "url": null,
+          "author": null,
+          "error": "Malformed markdown list entry"
+        },
+        {
+          "line_number": 5,
+          "section": "Algorithms & Data Structures",
+          "raw_line": "* [](https://example.com) - Empty Title",
+          "valid": false,
+          "title": null,
+          "url": null,
+          "author": null,
+          "error": "Malformed markdown list entry"
+        },
+        {
+          "line_number": 6,
+          "section": "Algorithms & Data Structures",
+          "raw_line": "* [FTP Scheme](ftp://example.com/file) - Author",
+          "valid": false,
+          "title": "FTP Scheme",
+          "url": "ftp://example.com/file",
+          "author": "Author",
+          "error": "Unsupported URL scheme: 'ftp'"
+        }
+      ]
+    },
+    {
+      "name": "unusual_url_characters",
+      "expected_valid": 2,
+      "actual_valid": 2,
+      "expected_invalid": 0,
+      "actual_invalid": 0,
+      "passed": true,
+      "results": [
+        {
+          "line_number": 2,
+          "section": "Artificial Intelligence",
+          "raw_line": "* [Query & Underscore](https://www.youtube.com/playlist?list=PL495mke12zYBLz2j_RoYbIltaYxvaTd9k&feature=shared) - CodePRO LK",
+          "valid": true,
+          "title": "Query & Underscore",
+          "url": "https://www.youtube.com/playlist?list=PL495mke12zYBLz2j_RoYbIltaYxvaTd9k&feature=shared",
+          "author": "CodePRO LK",
+          "error": null
+        },
+        {
+          "line_number": 3,
+          "section": "Artificial Intelligence",
+          "raw_line": "* [Percent Encoded & Fragment](https://example.com/course%20one/intro?q=a+b&v=1#top) - Author",
+          "valid": true,
+          "title": "Percent Encoded & Fragment",
+          "url": "https://example.com/course%20one/intro?q=a+b&v=1#top",
+          "author": "Author",
+          "error": null
+        }
+      ]
+    }
+  ],
+  "source_check": {
+    "source": "/Users/satyajitray/free-programming-books/courses/free-courses-si.md",
+    "total_parsed": 42,
+    "selected_found": 3,
+    "selected_entries": [
+      {
+        "line_number": 19,
+        "section": "Algorithms & Data Structures",
+        "raw_line": "* [Data Structures and Algorithms \\| Sinhala](https://www.youtube.com/playlist?list=PL495mke12zYDIwsabzb61OLdBpg3QDcXg) - CodePRO LK",
+        "valid": true,
+        "title": "Data Structures and Algorithms | Sinhala",
+        "url": "https://www.youtube.com/playlist?list=PL495mke12zYDIwsabzb61OLdBpg3QDcXg",
+        "author": "CodePRO LK",
+        "error": null
+      },
+      {
+        "line_number": 24,
+        "section": "Artificial Intelligence",
+        "raw_line": "* [Deep Learning Tutorial \\| Sinhala](https://www.youtube.com/playlist?list=PL495mke12zYBLz2j_RoYbIltaYxvaTd9k) - CodePRO LK",
+        "valid": true,
+        "title": "Deep Learning Tutorial | Sinhala",
+        "url": "https://www.youtube.com/playlist?list=PL495mke12zYBLz2j_RoYbIltaYxvaTd9k",
+        "author": "CodePRO LK",
+        "error": null
+      },
+      {
+        "line_number": 25,
+        "section": "Artificial Intelligence",
+        "raw_line": "* [Machine Learning Tutorial \\| Sinhala](https://www.youtube.com/playlist?list=PL495mke12zYDHN9ONfcal1eQfo8VqmOgu) - CodePRO LK",
+        "valid": true,
+        "title": "Machine Learning Tutorial | Sinhala",
+        "url": "https://www.youtube.com/playlist?list=PL495mke12zYDHN9ONfcal1eQfo8VqmOgu",
+        "author": "CodePRO LK",
+        "error": null
+      }
+    ],
+    "errors": []
+  }
+}
