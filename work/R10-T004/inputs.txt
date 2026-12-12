@@ -1,0 +1,8 @@
+Target file: books/free-programming-books-ur.md
+Target sections: C++, HTML
+Offline success fixture: tools/course_checks/fixtures/r10-t004-success.md
+Offline failure fixture: tools/course_checks/fixtures/r10-t004-failure.md
+Offline subject evidence: tools/course_checks/fixtures/r10-t004-subject-evidence.json
+Selected entries:
+- C++ Sikhiyei (Urdu): https://archive.org/details/CSikhiyeiUrduByAjnabiii (line 10, heading line 8, category C++)
+- HTML In Urdu Complete Tutorial Learning Book: https://www.eislamicbook.com/html-in-urdu-complete-tutorial-learning-book/ (line 15, heading line 13, category HTML)

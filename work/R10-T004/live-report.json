@@ -1,0 +1,39 @@
+{
+  "target_file": "books/free-programming-books-ur.md",
+  "target_sections": [
+    "C++",
+    "HTML"
+  ],
+  "concurrency": 1,
+  "timeout_seconds": 8.0,
+  "observed_on": "2026-12-12",
+  "results": [
+    {
+      "line": 10,
+      "category": "C++",
+      "name": "C++ Sikhiyei (Urdu)",
+      "url": "https://archive.org/details/CSikhiyeiUrduByAjnabiii",
+      "observed_on": "2026-12-12",
+      "http_status": 200,
+      "final_url": "https://archive.org/details/CSikhiyeiUrduByAjnabiii",
+      "page_title": "C++ Sikhiyei ( Urdu) By Ajnabiii : www.freepdfpost.blogspot.com : Free Download, Borrow, and Streaming : Internet Archive",
+      "meta_snippets": [
+        "C++ full in Urdu. Very best informative book",
+        "C++ Sikhiyei ( Urdu) By Ajnabiii : www.freepdfpost.blogspot.com : Free Download, Borrow, and Streaming : Internet Archive",
+        "C++ full in Urdu. Very best informative book"
+      ],
+      "action": "keep"
+    },
+    {
+      "line": 15,
+      "category": "HTML",
+      "name": "HTML In Urdu Complete Tutorial Learning Book",
+      "url": "https://www.eislamicbook.com/html-in-urdu-complete-tutorial-learning-book/",
+      "observed_on": "2026-12-12",
+      "http_status": 404,
+      "final_url": "https://eislamicbook.com/html-in-urdu-complete-tutorial-learning-book/",
+      "error": "HTTP Error 404: Not Found",
+      "action": "keep_pending_manual_review"
+    }
+  ]
+}
