@@ -1,0 +1,429 @@
+{
+  "target_file": "books/free-programming-books-ur.md",
+  "target_sections": [
+    "C++",
+    "HTML"
+  ],
+  "selected_entries": [
+    {
+      "line": 10,
+      "heading_line": 8,
+      "category": "C++",
+      "subsection": "",
+      "name": "C++ Sikhiyei (Urdu)",
+      "url": "https://archive.org/details/CSikhiyeiUrduByAjnabiii",
+      "metadata": "Ajnabiii (PDF, HTML)&rlm;",
+      "status": "valid",
+      "verification": "confirmed_by_subject_evidence",
+      "actual_subject": "C++ programming tutorial in Urdu",
+      "evidence_source": "Internet Archive metadata: 'C++ Sikhiyei ( Urdu) By Ajnabiii' — 'C++ full in Urdu. Very best informative book'",
+      "reason": "Placed under 'C++' (heading line 8); confirmed by subject: C++ programming tutorial in Urdu."
+    },
+    {
+      "line": 15,
+      "heading_line": 13,
+      "category": "HTML",
+      "subsection": "",
+      "name": "HTML In Urdu Complete Tutorial Learning Book",
+      "url": "https://www.eislamicbook.com/html-in-urdu-complete-tutorial-learning-book/",
+      "metadata": "Abid Bashir (Translated)&rlm;",
+      "status": "valid",
+      "verification": "confirmed_by_subject_evidence",
+      "actual_subject": "HTML tutorial book in Urdu",
+      "evidence_source": "Title and Urdu programming book catalogue metadata ('HTML In Urdu Complete Tutorial Learning Book' by Abid Bashir); live URL returned 301 -> 404 on 2026-12-12 and is preserved per no-removal-on-single-failure rule",
+      "reason": "Placed under 'HTML' (heading line 13); confirmed by subject: HTML tutorial book in Urdu."
+    }
+  ],
+  "target_analysis": {
+    "headings": [
+      {
+        "line": 1,
+        "level": 3,
+        "raw_heading": "Index",
+        "category": "Index",
+        "normalized_category": "index",
+        "anchor_id": "index",
+        "parent_section": null
+      },
+      {
+        "line": 8,
+        "level": 3,
+        "raw_heading": "<a id=\"cplusplus\"></a>C++",
+        "category": "C++",
+        "normalized_category": "c++",
+        "anchor_id": "cplusplus",
+        "parent_section": null
+      },
+      {
+        "line": 13,
+        "level": 3,
+        "raw_heading": "HTML",
+        "category": "HTML",
+        "normalized_category": "html",
+        "anchor_id": "html",
+        "parent_section": null
+      },
+      {
+        "line": 18,
+        "level": 3,
+        "raw_heading": "Python",
+        "category": "Python",
+        "normalized_category": "python",
+        "anchor_id": "python",
+        "parent_section": null
+      }
+    ],
+    "index_entries": [
+      {
+        "line": 3,
+        "title": "C++",
+        "normalized_title": "c++",
+        "anchor_id": "cplusplus"
+      },
+      {
+        "line": 4,
+        "title": "HTML",
+        "normalized_title": "html",
+        "anchor_id": "html"
+      },
+      {
+        "line": 5,
+        "title": "Python",
+        "normalized_title": "python",
+        "anchor_id": "python"
+      }
+    ],
+    "checked_entries_count": 2,
+    "category_mappings": [
+      {
+        "line": 10,
+        "heading_line": 8,
+        "category": "C++",
+        "subsection": "",
+        "name": "C++ Sikhiyei (Urdu)",
+        "url": "https://archive.org/details/CSikhiyeiUrduByAjnabiii",
+        "metadata": "Ajnabiii (PDF, HTML)&rlm;",
+        "status": "valid",
+        "verification": "confirmed_by_subject_evidence",
+        "actual_subject": "C++ programming tutorial in Urdu",
+        "evidence_source": "Internet Archive metadata: 'C++ Sikhiyei ( Urdu) By Ajnabiii' — 'C++ full in Urdu. Very best informative book'",
+        "reason": "Placed under 'C++' (heading line 8); confirmed by subject: C++ programming tutorial in Urdu."
+      },
+      {
+        "line": 15,
+        "heading_line": 13,
+        "category": "HTML",
+        "subsection": "",
+        "name": "HTML In Urdu Complete Tutorial Learning Book",
+        "url": "https://www.eislamicbook.com/html-in-urdu-complete-tutorial-learning-book/",
+        "metadata": "Abid Bashir (Translated)&rlm;",
+        "status": "valid",
+        "verification": "confirmed_by_subject_evidence",
+        "actual_subject": "HTML tutorial book in Urdu",
+        "evidence_source": "Title and Urdu programming book catalogue metadata ('HTML In Urdu Complete Tutorial Learning Book' by Abid Bashir); live URL returned 301 -> 404 on 2026-12-12 and is preserved per no-removal-on-single-failure rule",
+        "reason": "Placed under 'HTML' (heading line 13); confirmed by subject: HTML tutorial book in Urdu."
+      }
+    ],
+    "repeated_headings": [],
+    "misplaced_headings": [],
+    "misplaced_entries": [],
+    "proposed_moves": [],
+    "catalogue_correction_needed": false
+  },
+  "fixture_analyses": {
+    "success": {
+      "headings": [
+        {
+          "line": 1,
+          "level": 3,
+          "raw_heading": "Index",
+          "category": "Index",
+          "normalized_category": "index",
+          "anchor_id": "index",
+          "parent_section": null
+        },
+        {
+          "line": 13,
+          "level": 3,
+          "raw_heading": "<a id=\"cplusplus\"></a>C++",
+          "category": "C++",
+          "normalized_category": "c++",
+          "anchor_id": "cplusplus",
+          "parent_section": null
+        },
+        {
+          "line": 19,
+          "level": 3,
+          "raw_heading": "HTML",
+          "category": "HTML",
+          "normalized_category": "html",
+          "anchor_id": "html",
+          "parent_section": null
+        },
+        {
+          "line": 25,
+          "level": 3,
+          "raw_heading": "Python",
+          "category": "Python",
+          "normalized_category": "python",
+          "anchor_id": "python",
+          "parent_section": null
+        }
+      ],
+      "index_entries": [
+        {
+          "line": 3,
+          "title": "C++",
+          "normalized_title": "c++",
+          "anchor_id": "cplusplus"
+        },
+        {
+          "line": 4,
+          "title": "HTML",
+          "normalized_title": "html",
+          "anchor_id": "html"
+        },
+        {
+          "line": 5,
+          "title": "Python",
+          "normalized_title": "python",
+          "anchor_id": "python"
+        }
+      ],
+      "checked_entries_count": 4,
+      "category_mappings": [
+        {
+          "line": 15,
+          "heading_line": 13,
+          "category": "C++",
+          "subsection": "",
+          "name": "C++ Sikhiyei (Urdu)",
+          "url": "https://archive.org/details/CSikhiyeiUrduByAjnabiii",
+          "metadata": "Ajnabiii (PDF, HTML)&rlm;",
+          "status": "valid",
+          "verification": "confirmed_by_subject_evidence",
+          "actual_subject": "C++ programming tutorial in Urdu",
+          "evidence_source": "Internet Archive metadata: 'C++ Sikhiyei ( Urdu) By Ajnabiii' — 'C++ full in Urdu. Very best informative book'",
+          "reason": "Placed under 'C++' (heading line 13); confirmed by subject: C++ programming tutorial in Urdu."
+        },
+        {
+          "line": 16,
+          "heading_line": 13,
+          "category": "C++",
+          "subsection": "",
+          "name": "C++ for Python Developers",
+          "url": "https://example.org/cpp-for-python-devs",
+          "metadata": "Sample Author (HTML)",
+          "status": "valid",
+          "verification": "confirmed_by_subject_evidence",
+          "actual_subject": "C++ language guide aimed at developers with Python experience",
+          "evidence_source": "Offline fixture subject metadata",
+          "reason": "Placed under 'C++' (heading line 13); confirmed by subject: C++ language guide aimed at developers with Python experience."
+        },
+        {
+          "line": 21,
+          "heading_line": 19,
+          "category": "HTML",
+          "subsection": "",
+          "name": "HTML In Urdu Complete Tutorial Learning Book",
+          "url": "https://www.eislamicbook.com/html-in-urdu-complete-tutorial-learning-book/",
+          "metadata": "Abid Bashir (Translated)&rlm;",
+          "status": "valid",
+          "verification": "confirmed_by_subject_evidence",
+          "actual_subject": "HTML tutorial book in Urdu",
+          "evidence_source": "Title and Urdu programming book catalogue metadata ('HTML In Urdu Complete Tutorial Learning Book' by Abid Bashir); live URL returned 301 -> 404 on 2026-12-12 and is preserved per no-removal-on-single-failure rule",
+          "reason": "Placed under 'HTML' (heading line 19); confirmed by subject: HTML tutorial book in Urdu."
+        },
+        {
+          "line": 22,
+          "heading_line": 19,
+          "category": "HTML",
+          "subsection": "",
+          "name": "HTML5 and JavaScript Primer",
+          "url": "https://example.org/html-js-primer",
+          "metadata": "Sample Author (HTML)",
+          "status": "valid",
+          "verification": "preserved_no_keyword_reclassification",
+          "reason": "Preserved in named category 'HTML' (heading line 19); no contradicting subject evidence and no keyword-only reclassification."
+        }
+      ],
+      "repeated_headings": [],
+      "misplaced_headings": [],
+      "misplaced_entries": [],
+      "proposed_moves": [],
+      "catalogue_correction_needed": false
+    },
+    "failure": {
+      "headings": [
+        {
+          "line": 1,
+          "level": 3,
+          "raw_heading": "Index",
+          "category": "Index",
+          "normalized_category": "index",
+          "anchor_id": "index",
+          "parent_section": null
+        },
+        {
+          "line": 8,
+          "level": 3,
+          "raw_heading": "Python",
+          "category": "Python",
+          "normalized_category": "python",
+          "anchor_id": "python",
+          "parent_section": null
+        },
+        {
+          "line": 13,
+          "level": 3,
+          "raw_heading": "<a id=\"cplusplus\"></a>C++",
+          "category": "C++",
+          "normalized_category": "c++",
+          "anchor_id": "cplusplus",
+          "parent_section": null
+        },
+        {
+          "line": 18,
+          "level": 3,
+          "raw_heading": "HTML",
+          "category": "HTML",
+          "normalized_category": "html",
+          "anchor_id": "html",
+          "parent_section": null
+        },
+        {
+          "line": 23,
+          "level": 3,
+          "raw_heading": "HTML",
+          "category": "HTML",
+          "normalized_category": "html",
+          "anchor_id": "html",
+          "parent_section": null
+        }
+      ],
+      "index_entries": [
+        {
+          "line": 3,
+          "title": "C++",
+          "normalized_title": "c++",
+          "anchor_id": "cplusplus"
+        },
+        {
+          "line": 4,
+          "title": "HTML",
+          "normalized_title": "html",
+          "anchor_id": "html"
+        },
+        {
+          "line": 5,
+          "title": "Python",
+          "normalized_title": "python",
+          "anchor_id": "python"
+        }
+      ],
+      "checked_entries_count": 3,
+      "category_mappings": [
+        {
+          "line": 15,
+          "heading_line": 13,
+          "category": "C++",
+          "subsection": "",
+          "name": "C++ Guide",
+          "url": "https://example.org/cpp-guide",
+          "metadata": "Sample Author (HTML)",
+          "status": "valid",
+          "verification": "preserved_no_keyword_reclassification",
+          "reason": "Preserved in named category 'C++' (heading line 13); no contradicting subject evidence and no keyword-only reclassification."
+        },
+        {
+          "line": 20,
+          "heading_line": 18,
+          "category": "HTML",
+          "subsection": "",
+          "name": "Learn Python Step by Step",
+          "url": "https://example.org/learn-python-step-by-step",
+          "metadata": "Sample Author (PDF)",
+          "status": "misplaced_entry",
+          "verification": "contradicted_by_subject_evidence",
+          "actual_subject": "Python programming fundamentals (syntax, data structures, and scripting)",
+          "proposed_category": "Python",
+          "evidence_source": "Offline fixture subject metadata: 'Learn Python Step by Step'",
+          "reason": "Entry at line 20 is listed under 'HTML' (heading line 18), but its actual subject is 'Python programming fundamentals (syntax, data structures, and scripting)' (Offline fixture subject metadata: 'Learn Python Step by Step')."
+        },
+        {
+          "line": 25,
+          "heading_line": 23,
+          "category": "HTML",
+          "subsection": "",
+          "name": "HTML Reference",
+          "url": "https://example.org/html-ref",
+          "metadata": "Sample Author (HTML)",
+          "status": "valid",
+          "verification": "preserved_no_keyword_reclassification",
+          "reason": "Preserved in named category 'HTML' (heading line 23); no contradicting subject evidence and no keyword-only reclassification."
+        }
+      ],
+      "repeated_headings": [
+        {
+          "level": 3,
+          "category": "HTML",
+          "normalized_category": "html",
+          "lines": [
+            18,
+            23
+          ],
+          "reason": "Heading 'HTML' is repeated at lines [18, 23]."
+        }
+      ],
+      "misplaced_headings": [
+        {
+          "line": 13,
+          "level": 3,
+          "category": "C++",
+          "issue": "out_of_alphabetical_order",
+          "previous_line": 8,
+          "previous_category": "Python",
+          "reason": "Heading 'C++' at line 13 appears after 'Python' (line 8), violating alphabetical order."
+        },
+        {
+          "line": 8,
+          "level": 3,
+          "category": "Python",
+          "issue": "index_order_mismatch",
+          "expected_category_at_position": "c++",
+          "reason": "Heading 'Python' at line 8 does not match ### Index sequence (['c++', 'html', 'python'])."
+        }
+      ],
+      "misplaced_entries": [
+        {
+          "line": 20,
+          "heading_line": 18,
+          "category": "HTML",
+          "subsection": "",
+          "name": "Learn Python Step by Step",
+          "url": "https://example.org/learn-python-step-by-step",
+          "metadata": "Sample Author (PDF)",
+          "status": "misplaced_entry",
+          "verification": "contradicted_by_subject_evidence",
+          "actual_subject": "Python programming fundamentals (syntax, data structures, and scripting)",
+          "proposed_category": "Python",
+          "evidence_source": "Offline fixture subject metadata: 'Learn Python Step by Step'",
+          "reason": "Entry at line 20 is listed under 'HTML' (heading line 18), but its actual subject is 'Python programming fundamentals (syntax, data structures, and scripting)' (Offline fixture subject metadata: 'Learn Python Step by Step')."
+        }
+      ],
+      "proposed_moves": [
+        {
+          "line": 20,
+          "name": "Learn Python Step by Step",
+          "url": "https://example.org/learn-python-step-by-step",
+          "current_category": "HTML",
+          "proposed_category": "Python",
+          "actual_subject": "Python programming fundamentals (syntax, data structures, and scripting)",
+          "evidence_source": "Offline fixture subject metadata: 'Learn Python Step by Step'",
+          "reason": "Move from 'HTML' to 'Python' based on actual subject: Python programming fundamentals (syntax, data structures, and scripting)."
+        }
+      ],
+      "catalogue_correction_needed": true
+    }
+  }
+}
