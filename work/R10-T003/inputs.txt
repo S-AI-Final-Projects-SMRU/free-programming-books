@@ -1,0 +1,7 @@
+Target file: books/free-programming-books-sk.md
+Offline success fixture: tools/course_checks/fixtures/r10-t003-success.md
+Offline failure fixture: tools/course_checks/fixtures/r10-t003-failure.md
+Selected entries:
+- Zodpovednosť na internete: https://knihy.nic.cz (line 15, Language Agnostic -> Právo)
+- Malá kniha programovania: https://greenie.elist.sk/knihy/html/mala-kniha-programovania.html (line 20, Language Agnostic -> Všeobecné programovanie)
+- Linux ako niečo navyše: https://greenie.elist.sk/knihy/linux-ako-nieco-navyse.pdf (line 25, Operačné systémy)
