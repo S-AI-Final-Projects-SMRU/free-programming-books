@@ -1,0 +1,23 @@
+[
+  {
+    "line": 15,
+    "category": "Bases de Datos",
+    "name": "Conceptos fundamentales: Bases de datos relacionales",
+    "url": "https://www.youtube.com/playlist?list=PLzSFZWTjelbJ01UciHPAWTqUFWesoGr9A",
+    "metadata": "Programación y más (screencast)"
+  },
+  {
+    "line": 20,
+    "category": "Ciencia de Datos",
+    "name": "BigDateame",
+    "url": "https://open.spotify.com/show/0aikWOJmQMglEmbmbHqv4q",
+    "metadata": "Iker Gómez García (podcast)"
+  },
+  {
+    "line": 21,
+    "category": "Ciencia de Datos",
+    "name": "DataFuturologyEspanol",
+    "url": "https://podcasts.apple.com/es/podcast/data-futurology-espa%C3%B1ol/id1523527265",
+    "metadata": "Felipe Flores (podcast)"
+  }
+]
