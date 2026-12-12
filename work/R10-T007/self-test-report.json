@@ -1,0 +1,118 @@
+{
+  "task": "R10-T007",
+  "timestamp_utc": "2026-12-12T17:39:22.158753+00:00",
+  "tool_versions": {
+    "python": "3.14.7",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O"
+  },
+  "source_file": "books/free-programming-books-te.md",
+  "parsed_entries": [
+    {
+      "line": 12,
+      "title": "Books - Telugu",
+      "url": "https://sites.google.com/nptel.iitm.ac.in/translated-ebook/telugu"
+    },
+    {
+      "line": 17,
+      "title": "Introduction to C | Telugu",
+      "url": "https://www.computerintelugu.com/2012/11/cmenu.html"
+    },
+    {
+      "line": 22,
+      "title": "Core Java in Telugu | Java Programming",
+      "url": "https://www.youtube.com/playlist?list=PLz8gl4BEGkEGYXNZrIRHJUSoxS_FPBrDy"
+    }
+  ],
+  "fixture_results": [
+    {
+      "id": "http-200",
+      "line": 12,
+      "url": "https://sites.google.com/nptel.iitm.ac.in/translated-ebook/telugu",
+      "expected_label": "success",
+      "actual_label": "success",
+      "expected_recommend_removal": false,
+      "actual_recommend_removal": false,
+      "passed": true,
+      "detail": "HEAD succeeded with 200"
+    },
+    {
+      "id": "http-404-unconfirmed",
+      "line": 17,
+      "url": "https://example.invalid/missing-unconfirmed",
+      "expected_label": "missing_resource",
+      "actual_label": "missing_resource",
+      "expected_recommend_removal": false,
+      "actual_recommend_removal": false,
+      "passed": true,
+      "detail": "HTTP 404; recommend removal only if manually confirmed"
+    },
+    {
+      "id": "http-404-confirmed",
+      "line": 17,
+      "url": "https://example.invalid/missing-confirmed",
+      "expected_label": "missing_resource",
+      "actual_label": "missing_resource",
+      "expected_recommend_removal": true,
+      "actual_recommend_removal": true,
+      "passed": true,
+      "detail": "HTTP 404; recommend removal only if manually confirmed"
+    },
+    {
+      "id": "http-429",
+      "line": 22,
+      "url": "https://www.youtube.com/playlist?list=PLz8gl4BEGkEGYXNZrIRHJUSoxS_FPBrDy",
+      "expected_label": "rate_limited",
+      "actual_label": "rate_limited",
+      "expected_recommend_removal": false,
+      "actual_recommend_removal": false,
+      "passed": true,
+      "detail": "HTTP 429 rate limited; not a dead link"
+    },
+    {
+      "id": "http-403",
+      "line": 17,
+      "url": "https://www.computerintelugu.com/2012/11/cmenu.html",
+      "expected_label": "forbidden",
+      "actual_label": "forbidden",
+      "expected_recommend_removal": false,
+      "actual_recommend_removal": false,
+      "passed": true,
+      "detail": "HTTP 403 forbidden; may block automated requests"
+    },
+    {
+      "id": "head-405-get-200",
+      "line": 17,
+      "url": "https://www.computerintelugu.com/2012/11/cmenu.html",
+      "expected_label": "success_get_fallback",
+      "actual_label": "success_get_fallback",
+      "expected_recommend_removal": false,
+      "actual_recommend_removal": false,
+      "passed": true,
+      "detail": "HEAD returned 405; GET fallback succeeded with 200"
+    },
+    {
+      "id": "timeout",
+      "line": 12,
+      "url": "https://sites.google.com/nptel.iitm.ac.in/translated-ebook/telugu",
+      "expected_label": "timeout",
+      "actual_label": "timeout",
+      "expected_recommend_removal": false,
+      "actual_recommend_removal": false,
+      "passed": true,
+      "detail": "Request timed out; do not remove on single timeout"
+    },
+    {
+      "id": "dns-failure",
+      "line": 12,
+      "url": "https://nonexistent.example.invalid/resource",
+      "expected_label": "dns_failure",
+      "actual_label": "dns_failure",
+      "expected_recommend_removal": false,
+      "actual_recommend_removal": false,
+      "passed": true,
+      "detail": "DNS resolution failed; verify manually"
+    }
+  ],
+  "failures": [],
+  "status": "PASS"
+}
