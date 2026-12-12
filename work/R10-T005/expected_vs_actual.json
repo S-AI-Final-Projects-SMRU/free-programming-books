@@ -1,0 +1,15 @@
+{
+  "self_test": {
+    "command": "python3 tools/course_checks/r10-t005.py --self-test",
+    "expected_exit_code": 0,
+    "actual_exit_code": 0,
+    "actual_output": "SELF-TEST PASSED: all fixture assertions succeeded."
+  },
+  "target_check": {
+    "command": "python3 tools/course_checks/r10-t005.py --json",
+    "expected_exit_code": 0,
+    "actual_exit_code": 0,
+    "entries_checked": 3,
+    "entries_valid": 3
+  }
+}
