@@ -1,0 +1,7 @@
+Target file: casts/free-podcasts-screencasts-es.md
+Offline success fixture: tools/course_checks/fixtures/r10-t001-success.md
+Offline failure fixture: tools/course_checks/fixtures/r10-t001-failure.md
+Selected URLs:
+- https://www.youtube.com/playlist?list=PLzSFZWTjelbJ01UciHPAWTqUFWesoGr9A (line 15)
+- https://open.spotify.com/show/0aikWOJmQMglEmbmbHqv4q (line 20)
+- https://podcasts.apple.com/es/podcast/data-futurology-espa%C3%B1ol/id1523527265 (line 21)
