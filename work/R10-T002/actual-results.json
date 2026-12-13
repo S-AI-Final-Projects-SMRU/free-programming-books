@@ -1,0 +1,234 @@
+{
+  "target_file": "casts/free-podcasts-screencasts-ru.md",
+  "target_section": "Информационные технологии и безопасность",
+  "max_requests_budget": 5,
+  "selected_entries": [
+    {
+      "line": 24,
+      "section": "Информационные технологии и безопасность",
+      "name": "Квант безопасности",
+      "url": "https://soundcloud.com/nikita-remezov",
+      "metadata": "(Podcast)"
+    },
+    {
+      "line": 25,
+      "section": "Информационные технологии и безопасность",
+      "name": "LinkMeUp",
+      "url": "https://linkmeup.ru",
+      "metadata": "(Podcast)"
+    },
+    {
+      "line": 26,
+      "section": "Информационные технологии и безопасность",
+      "name": "Noise Security Bit",
+      "url": "https://podster.fm/podcasts/noisebit",
+      "metadata": "(Podcast)"
+    }
+  ],
+  "section_entries_count": 4,
+  "fixture_results": [
+    {
+      "fixture": "success",
+      "line": 14,
+      "name": "Direct OK Cast",
+      "url": "https://example.org/direct-ok",
+      "status": "ok",
+      "final_url": "https://example.org/direct-ok",
+      "requests_used": 1,
+      "chain": [
+        {
+          "hop": 1,
+          "url": "https://example.org/direct-ok",
+          "status_code": 200,
+          "location": null
+        }
+      ],
+      "observed_on": "2026-12-11",
+      "recommendation": {
+        "action": "keep",
+        "official_url": "https://example.org/direct-ok",
+        "observed_on": "2026-12-11",
+        "reason": "URL returned HTTP 200 OK directly."
+      }
+    },
+    {
+      "fixture": "success",
+      "line": 15,
+      "name": "Moved Cast",
+      "url": "http://old.example.org/show",
+      "status": "moved",
+      "final_url": "https://official.example.org/show",
+      "requests_used": 2,
+      "chain": [
+        {
+          "hop": 1,
+          "url": "http://old.example.org/show",
+          "status_code": 301,
+          "location": "https://official.example.org/show"
+        },
+        {
+          "hop": 2,
+          "url": "https://official.example.org/show",
+          "status_code": 200,
+          "location": null
+        }
+      ],
+      "observed_on": "2026-12-11",
+      "recommendation": {
+        "action": "update_url",
+        "official_url": "https://official.example.org/show",
+        "observed_on": "2026-12-11",
+        "reason": "Permanent redirect resolved to canonical official URL."
+      }
+    },
+    {
+      "fixture": "failure",
+      "line": 8,
+      "name": "Looping Cast",
+      "url": "https://loop.example.org/start",
+      "status": "redirect_loop",
+      "final_url": "https://loop.example.org/start",
+      "requests_used": 2,
+      "chain": [
+        {
+          "hop": 1,
+          "url": "https://loop.example.org/start",
+          "status_code": 302,
+          "location": "https://loop.example.org/next"
+        },
+        {
+          "hop": 2,
+          "url": "https://loop.example.org/next",
+          "status_code": 302,
+          "location": "https://loop.example.org/start"
+        }
+      ],
+      "observed_on": "2026-12-11",
+      "recommendation": {
+        "action": "keep_pending_manual_review",
+        "official_url": null,
+        "observed_on": "2026-12-11",
+        "reason": "Redirect loop detected; manual browser check required before any change."
+      }
+    },
+    {
+      "fixture": "failure",
+      "line": 9,
+      "name": "Slow Timeout Cast",
+      "url": "https://timeout.example.org/slow",
+      "status": "timeout",
+      "final_url": "https://timeout.example.org/slow",
+      "requests_used": 0,
+      "chain": [],
+      "observed_on": "2026-12-11",
+      "recommendation": {
+        "action": "keep_pending_manual_review",
+        "official_url": null,
+        "observed_on": "2026-12-11",
+        "reason": "Automated request timed out; do not remove based on a single failure."
+      }
+    },
+    {
+      "fixture": "failure",
+      "line": 10,
+      "name": "Transient Failure Cast",
+      "url": "https://flaky.example.org/feed",
+      "status": "transient_failure",
+      "final_url": "https://flaky.example.org/feed",
+      "requests_used": 1,
+      "chain": [
+        {
+          "hop": 1,
+          "url": "https://flaky.example.org/feed",
+          "status_code": 503,
+          "location": null
+        }
+      ],
+      "observed_on": "2026-12-11",
+      "recommendation": {
+        "action": "keep_pending_manual_review",
+        "official_url": null,
+        "observed_on": "2026-12-11",
+        "reason": "Transient HTTP 503 response; never auto-remove."
+      }
+    },
+    {
+      "fixture": "failure",
+      "line": 11,
+      "name": "Login Wall Cast",
+      "url": "https://gated.example.org/members",
+      "status": "login_wall",
+      "final_url": "https://gated.example.org/login",
+      "requests_used": 2,
+      "chain": [
+        {
+          "hop": 1,
+          "url": "https://gated.example.org/members",
+          "status_code": 302,
+          "location": "https://gated.example.org/login"
+        },
+        {
+          "hop": 2,
+          "url": "https://gated.example.org/login",
+          "status_code": 401,
+          "location": null
+        }
+      ],
+      "observed_on": "2026-12-11",
+      "recommendation": {
+        "action": "keep_pending_manual_review",
+        "official_url": null,
+        "observed_on": "2026-12-11",
+        "reason": "HTTP 401 authorization/access wall; never auto-remove."
+      }
+    },
+    {
+      "fixture": "failure",
+      "line": 12,
+      "name": "Budget Exceeded Cast",
+      "url": "https://hops.example.org/hop-0",
+      "status": "budget_exceeded",
+      "final_url": "https://hops.example.org/hop-5",
+      "requests_used": 5,
+      "chain": [
+        {
+          "hop": 1,
+          "url": "https://hops.example.org/hop-0",
+          "status_code": 302,
+          "location": "https://hops.example.org/hop-1"
+        },
+        {
+          "hop": 2,
+          "url": "https://hops.example.org/hop-1",
+          "status_code": 302,
+          "location": "https://hops.example.org/hop-2"
+        },
+        {
+          "hop": 3,
+          "url": "https://hops.example.org/hop-2",
+          "status_code": 302,
+          "location": "https://hops.example.org/hop-3"
+        },
+        {
+          "hop": 4,
+          "url": "https://hops.example.org/hop-3",
+          "status_code": 302,
+          "location": "https://hops.example.org/hop-4"
+        },
+        {
+          "hop": 5,
+          "url": "https://hops.example.org/hop-4",
+          "status_code": 302,
+          "location": "https://hops.example.org/hop-5"
+        }
+      ],
+      "observed_on": "2026-12-11",
+      "recommendation": {
+        "action": "keep_pending_manual_review",
+        "official_url": null,
+        "observed_on": "2026-12-11",
+        "reason": "Exceeded bounded request budget (5); manual check required."
+      }
+    }
+  ]
+}
