@@ -1,0 +1,177 @@
+{
+  "task_id": "R10-T010",
+  "passed": true,
+  "total_checks": 11,
+  "passed_checks": 11,
+  "checks": [
+    {
+      "name": "actual_source_entry_count",
+      "passed": true,
+      "detail": "expected 3 scoped entries, got 3"
+    },
+    {
+      "name": "actual_source_line_numbers",
+      "passed": true,
+      "detail": "expected lines [19, 20, 25], got [19, 20, 25]"
+    },
+    {
+      "name": "scoped_section_filtering",
+      "passed": true,
+      "detail": "got 3 entries in sections ['C', 'C', 'C\\\\#']"
+    },
+    {
+      "name": "before_redirect_detected",
+      "passed": true,
+      "detail": "got recommendation={'classification': 'redirecting_ok', 'action': 'update_url', 'recommended_url': 'https://repository.kallipos.gr/handle/11419/1346', 'remove_recommended': False, 'reason': 'URL redirects to a canonical HTTPS landing page.'}"
+    },
+    {
+      "name": "deterministic_output",
+      "passed": true,
+      "detail": "two runs on identical inputs produced identical JSON"
+    },
+    {
+      "name": "all_selected_entries_verified_ok",
+      "passed": true,
+      "detail": "all 3 entries classified as verified_ok"
+    },
+    {
+      "name": "facts_and_recommendations_separated",
+      "passed": true,
+      "detail": "every entry separates observed_facts from recommendations"
+    },
+    {
+      "name": "failure_case_single_rate_limit_429",
+      "passed": true,
+      "detail": "classification=unverified, remove_recommended=False"
+    },
+    {
+      "name": "failure_case_single_network_timeout",
+      "passed": true,
+      "detail": "classification=unverified, remove_recommended=False"
+    },
+    {
+      "name": "failure_case_single_http_404",
+      "passed": true,
+      "detail": "classification=unverified, remove_recommended=False"
+    },
+    {
+      "name": "sensitive_headers_stripped",
+      "passed": true,
+      "detail": "sanitized keys=['content-type']"
+    }
+  ],
+  "report": {
+    "task_id": "R10-T010",
+    "source_file": "books/free-programming-books-el.md",
+    "scoped_sections": [
+      "C",
+      "C\\#"
+    ],
+    "mode": "offline_fixture",
+    "entry_count": 3,
+    "entries": [
+      {
+        "line": 19,
+        "section": "C",
+        "title": "Διαδικαστικός προγραμματισμός",
+        "url": "https://repository.kallipos.gr/handle/11419/1346",
+        "metadata": "- Μαστοροκώστας Πάρις (PDF)",
+        "observed_facts": {
+          "http_status": 200,
+          "final_url": "https://repository.kallipos.gr/handle/11419/1346",
+          "redirect_chain": [],
+          "content_type": "text/html;charset=UTF-8",
+          "page_title": "Kallipos: Procedural Programming",
+          "detected_license": "creativecommons.org/licenses/by-nc-nd/3.0/gr",
+          "error": null,
+          "source": "offline_fixture"
+        },
+        "recommendations": {
+          "classification": "verified_ok",
+          "action": "keep_as_is",
+          "recommended_url": null,
+          "remove_recommended": false,
+          "reason": "Direct HTTP 200 OK to canonical HTTPS resource; metadata is accurate."
+        },
+        "before_after": {
+          "line": 19,
+          "section": "C",
+          "title": "Διαδικαστικός προγραμματισμός",
+          "before_url": "https://repository.kallipos.gr/bitstream/11419/1346/3/00_master%20document_KOY.pdf",
+          "after_url": "https://repository.kallipos.gr/handle/11419/1346",
+          "before_metadata": "- Μαστοροκώστας Πάρις (PDF)",
+          "after_metadata": "- Μαστοροκώστας Πάρις (PDF)",
+          "manual_decision": "Updated redirecting /bitstream/ URL (302 -> http -> 301 -> https://repository.kallipos.gr/handle/11419/1346) to canonical HTTPS handle URL; retained author and (PDF) tag."
+        }
+      },
+      {
+        "line": 20,
+        "section": "C",
+        "title": "Μια σύγχρονη προσέγγιση στη γλώσσα C",
+        "url": "https://repository.kallipos.gr/handle/11419/11683",
+        "metadata": "- Αλέξανδρος Τζάλλας, Χρήστος Γκόγκος, Ιωάννης Τσούλος (PDF) (CC BY-NC-SA)",
+        "observed_facts": {
+          "http_status": 200,
+          "final_url": "https://repository.kallipos.gr/handle/11419/11683",
+          "redirect_chain": [],
+          "content_type": "text/html;charset=UTF-8",
+          "page_title": "Kallipos: A modern approach to the C programming language",
+          "detected_license": "creativecommons.org/licenses/by-nc-sa/4.0/deed.el",
+          "error": null,
+          "source": "offline_fixture"
+        },
+        "recommendations": {
+          "classification": "verified_ok",
+          "action": "keep_as_is",
+          "recommended_url": null,
+          "remove_recommended": false,
+          "reason": "Direct HTTP 200 OK to canonical HTTPS resource; metadata is accurate."
+        },
+        "before_after": {
+          "line": 20,
+          "section": "C",
+          "title": "Μια σύγχρονη προσέγγιση στη γλώσσα C",
+          "before_url": "https://repository.kallipos.gr/handle/11419/11683",
+          "after_url": "https://repository.kallipos.gr/handle/11419/11683",
+          "before_metadata": "- Αλέξανδρος Τζάλλας, Χρήστος Γκόγκος, Ιωάννης Τσούλος (PDF) (CC BY-NC-SA)",
+          "after_metadata": "- Αλέξανδρος Τζάλλας, Χρήστος Γκόγκος, Ιωάννης Τσούλος (PDF) (CC BY-NC-SA)",
+          "manual_decision": "Verified HTTP 200 OK directly with CC BY-NC-SA 4.0 license and PDF download; kept unchanged."
+        }
+      },
+      {
+        "line": 25,
+        "section": "C\\#",
+        "title": "Επίλυση προβλημάτων με τη γλώσσα C#",
+        "url": "https://repository.kallipos.gr/handle/11419/9349",
+        "metadata": "- Νικόλαος Ζάχαρης (PDF) (CC BY-NC-SA)",
+        "observed_facts": {
+          "http_status": 200,
+          "final_url": "https://repository.kallipos.gr/handle/11419/9349",
+          "redirect_chain": [],
+          "content_type": "text/html;charset=UTF-8",
+          "page_title": "Kallipos: Problem solving using C#",
+          "detected_license": "creativecommons.org/licenses/by-nc-sa/4.0/deed.el",
+          "error": null,
+          "source": "offline_fixture"
+        },
+        "recommendations": {
+          "classification": "verified_ok",
+          "action": "keep_as_is",
+          "recommended_url": null,
+          "remove_recommended": false,
+          "reason": "Direct HTTP 200 OK to canonical HTTPS resource; metadata is accurate."
+        },
+        "before_after": {
+          "line": 25,
+          "section": "C\\#",
+          "title": "Επίλυση προβλημάτων με τη γλώσσα C#",
+          "before_url": "https://repository.kallipos.gr/handle/11419/9349",
+          "after_url": "https://repository.kallipos.gr/handle/11419/9349",
+          "before_metadata": "- Νικόλαος Ζάχαρης (PDF) (CC BY-NC-SA)",
+          "after_metadata": "- Νικόλαος Ζάχαρης (PDF) (CC BY-NC-SA)",
+          "manual_decision": "Verified HTTP 200 OK directly with CC BY-NC-SA 4.0 license and PDF download; kept unchanged."
+        }
+      }
+    ]
+  }
+}
