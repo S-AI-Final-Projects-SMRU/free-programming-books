@@ -22,8 +22,8 @@
 ### Информационные технологии и безопасность
 
 * [Квант безопасности](https://soundcloud.com/nikita-remezov) (Podcast)
-* [LinkMeUp](http://linkmeup.ru) (Podcast)
-* [Noise Security Bit](https://noisebit.podster.fm) (Podcast)
+* [LinkMeUp](https://linkmeup.ru) (Podcast)
+* [Noise Security Bit](https://podster.fm/podcasts/noisebit) (Podcast)
 * [uWebDesign](https://uwebdesign.ru) (Podcast)
 
 

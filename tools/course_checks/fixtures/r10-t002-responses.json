@@ -1,0 +1,61 @@
+{
+  "https://example.org/direct-ok": {
+    "status_code": 200,
+    "location": null
+  },
+  "http://old.example.org/show": {
+    "status_code": 301,
+    "location": "https://official.example.org/show"
+  },
+  "https://official.example.org/show": {
+    "status_code": 200,
+    "location": null
+  },
+  "https://loop.example.org/start": {
+    "status_code": 302,
+    "location": "https://loop.example.org/next"
+  },
+  "https://loop.example.org/next": {
+    "status_code": 302,
+    "location": "https://loop.example.org/start"
+  },
+  "https://timeout.example.org/slow": {
+    "error": "timeout"
+  },
+  "https://flaky.example.org/feed": {
+    "status_code": 503,
+    "location": null
+  },
+  "https://gated.example.org/members": {
+    "status_code": 302,
+    "location": "https://gated.example.org/login"
+  },
+  "https://gated.example.org/login": {
+    "status_code": 401,
+    "location": null
+  },
+  "https://hops.example.org/hop-0": {
+    "status_code": 302,
+    "location": "https://hops.example.org/hop-1"
+  },
+  "https://hops.example.org/hop-1": {
+    "status_code": 302,
+    "location": "https://hops.example.org/hop-2"
+  },
+  "https://hops.example.org/hop-2": {
+    "status_code": 302,
+    "location": "https://hops.example.org/hop-3"
+  },
+  "https://hops.example.org/hop-3": {
+    "status_code": 302,
+    "location": "https://hops.example.org/hop-4"
+  },
+  "https://hops.example.org/hop-4": {
+    "status_code": 302,
+    "location": "https://hops.example.org/hop-5"
+  },
+  "https://hops.example.org/hop-5": {
+    "status_code": 200,
+    "location": null
+  }
+}

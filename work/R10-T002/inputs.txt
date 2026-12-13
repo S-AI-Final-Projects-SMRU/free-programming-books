@@ -1,0 +1,9 @@
+Target file: casts/free-podcasts-screencasts-ru.md
+Target section: Информационные технологии и безопасность
+Offline success fixture: tools/course_checks/fixtures/r10-t002-success.md
+Offline failure fixture: tools/course_checks/fixtures/r10-t002-failure.md
+Offline mock responses: tools/course_checks/fixtures/r10-t002-responses.json
+Selected entries:
+- Line 24: Квант безопасности — https://soundcloud.com/nikita-remezov (kept unchanged; live timeout on local network)
+- Line 25: LinkMeUp — https://linkmeup.ru (updated from http://linkmeup.ru; HTTPS returns 200 and canonical linkmeup.ru)
+- Line 26: Noise Security Bit — https://podster.fm/podcasts/noisebit (updated from https://noisebit.podster.fm; 301 -> 200 canonical URL)
