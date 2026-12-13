@@ -1,3 +1,4 @@
+# Course Checkers
 # Course Checks
 
 ## R10-T001 Checker (`r10-t001.py`)
@@ -33,6 +34,37 @@ python3 tools/course_checks/r10-t001.py
 
 ---
 
+## R10-T003 Checker (`r10-t003.py`)
+
+Minimal Python 3 standard-library duplicate-detection parser and self-test checker for `books/free-programming-books-sk.md`.
+
+### Selected Entries
+
+| Line | Section | Subsection | Title | URL | Metadata |
+| --- | --- | --- | --- | --- | --- |
+| 15 | Language Agnostic | Právo | Zodpovednosť na internete | `https://knihy.nic.cz` | Zodpovednosť na internete (PDF) |
+| 20 | Language Agnostic | Všeobecné programovanie | Malá kniha programovania | `https://greenie.elist.sk/knihy/html/mala-kniha-programovania.html` | Stanislav Hoferek (HTML) |
+| 25 | Operačné systémy | — | Linux ako niečo navyše | `https://greenie.elist.sk/knihy/linux-ako-nieco-navyse.pdf` | Stanislav Hoferek (PDF) |
+
+### Behavior
+
+- Scopes parsing to `books/free-programming-books-sk.md` (ignoring `### Index` and fenced code blocks) while retaining 1-based source line numbers.
+- Groups exact duplicate URLs and conservative URL-normalization matches (scheme case / `http` vs `https`, lowercase host, default ports `:80`/`:443`, trailing slash).
+- Keeps query parameters and non-empty `#fragment` anchors distinct so query-dependent resources and distinct anchors are never merged.
+- Emits `manual_review_required: true` pairs for any duplicate candidates; makes no catalogue edits unless evidence requires one (`books/free-programming-books-sk.md` has 0 duplicates).
+
+### Usage
+
+Run the self-test (exits non-zero on assertion failure):
+
+```bash
+python3 tools/course_checks/r10-t003.py --self-test
+```
+
+Print the duplicate-detection JSON report:
+
+```bash
+python3 tools/course_checks/r10-t003.py
 ## R10-T004 Checker (`r10-t004.py`)
 
 Category-placement and heading-consistency checker and self-test for `books/free-programming-books-ur.md` (scoped to `### <a id="cplusplus"></a>C++` and `### HTML`).
@@ -74,6 +106,8 @@ python3 tools/course_checks/r10-t004.py --live
 
 ### Fixtures
 
+- `fixtures/r10-t003-success.md`: Verifies `### Index` and fenced-code links are ignored, source line numbers are retained, and distinct `#fragment` anchors and `?query` parameters are not merged.
+- `fixtures/r10-t003-failure.md`: Verifies both exact duplicate URLs and conservative URL-normalization matches are detected with source line numbers and manual-review pairs.
 - `fixtures/r10-t004-success.md`: Verifies scoped parsing (ignores `### Index`, fenced code blocks, and `### Python`), 1-based line retention, valid anchor-stripped headings, and preservation of keyword-containing titles (`C++ for Python Developers`, `HTML5 and JavaScript Primer`) without keyword-only reclassification.
 - `fixtures/r10-t004-failure.md`: Verifies detection of repeated headings (`HTML` at lines 18 and 23), misplaced headings (`C++` after `Python`, plus `### Index` order mismatch), and a deliberately misplaced entry (`Learn Python Step by Step` at line 20 under `HTML`) with a proposed move citing its actual subject.
 - `fixtures/r10-t004-subject-evidence.json`: Deterministic offline subject evidence for the selected target entries and fixture test cases.
