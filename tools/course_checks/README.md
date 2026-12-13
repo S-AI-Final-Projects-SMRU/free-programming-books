@@ -83,6 +83,22 @@ Bounded redirect verification parser and self-test checker for `casts/free-podca
 - Resolves redirects with a bounded request budget (`max_requests = 5`) and distinguishes `ok` (`200`), `moved` (`301`/`308` -> `200`), `temporary_redirect` (`302`/`303`/`307` -> `200`), `redirect_loop`, `timeout`, `transient_failure` (`429`/`5xx`/network errors), `login_wall` (`401`/`403`/login endpoints), and `budget_exceeded`.
 - Never recommends deleting a resource on a single automated failure (`keep_pending_manual_review`).
 - Live mode (`--live`) checks only the fixed 3 selected entries sequentially (`concurrency = 1`, `timeout = 8.0s`) and records `final_url` and `observed_on`.
+# R10-T005 Metadata Verification Checker
+
+Checker: `tools/course_checks/r10-t005.py`  
+Target file: `courses/free-courses-ta.md` (sections `AI` and `Android`)
+
+## Selected Entries
+
+1. **AI Tutorials in Tamil** — `https://www.youtube.com/playlist?list=PLLHRrAfRqTbPbodOKyV6QeEOMx8KaBiSm`
+2. **Artificial Intelligence Course for Beginners in Tamil** — `https://www.youtube.com/playlist?list=PLMn73l82HB5B9oMtKeAexWVdXLRL_BChV`
+3. **Android In Tamil 2019** — `https://youtube.com/playlist?list=PL4unWLKFsZfcGBja19mrwodNm6AyzZk2B`
+
+## Usage
+
+```bash
+python3 tools/course_checks/r10-t005.py --self-test
+python3 tools/course_checks/r10-t005.py --json
 ## R10-T004 Checker (`r10-t004.py`)
 
 Category-placement and heading-consistency checker and self-test for `books/free-programming-books-ur.md` (scoped to `### <a id="cplusplus"></a>C++` and `### HTML`).
