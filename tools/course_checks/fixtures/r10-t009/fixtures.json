@@ -1,0 +1,201 @@
+{
+  "task": "R10-T009",
+  "source_file": "courses/free-courses-he.md",
+  "scoped_sections": ["C++", "Python"],
+  "selected_entries": [
+    {
+      "line": 12,
+      "section": "C++",
+      "title": "מבוא לתכנות בשפת C++",
+      "url": "https://campus.gov.il/course/course-v1-basmach-pc264/"
+    },
+    {
+      "line": 17,
+      "section": "Python",
+      "title": "Next.py – הצעד הבא שלך בפייתון",
+      "url": "https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/"
+    },
+    {
+      "line": 18,
+      "section": "Python",
+      "title": "network.py לתכנת במרחב הרשת",
+      "url": "https://campus.gov.il/course/cs-gov-cs-networkpy103-2020-1/"
+    }
+  ],
+  "scoping_fixture": {
+    "markdown": "<div dir=\"rtl\" markdown=\"1\">\n\n### <a id=\"cpp\"></a>C++\n\n* [מבוא לתכנות בשפת C++&lrm;](https://campus.gov.il/course/course-v1-basmach-pc264/) (קמפוסIL&lrm; ובסמ״ח)\n\n\n### Python\n\n* [Next.py –&lrm; הצעד הבא שלך בפיתון](https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/) (קמפוסIL&lrm; והמרכז לחינוך סייבר)\n* [network.py&lrm; לתכנת במרחב הרשת](https://campus.gov.il/course/cs-gov-cs-networkpy103-2020-1/) (קמפוסIL&lrm; והמרכז לחינוך סייבר)\n\n\n### R\n\n* [מבוא לתכנות ועיבוד נתונים בשפת R&rlm;](https://campus.gov.il/course/telhai-acd-rfp4-telhai-r/) (קמפוסIL&lrm; ומכללת תל־חי)\n\n\n</div>\n",
+    "expected_scoped_count": 3,
+    "expected_lines": [5, 10, 11],
+    "excluded_section": "R"
+  },
+  "access_cases": [
+    {
+      "name": "success_free_open_course",
+      "entry": {
+        "line": 12,
+        "section": "C++",
+        "title": "מבוא לתכנות בשפת C++",
+        "url": "https://campus.gov.il/course/course-v1-basmach-pc264/"
+      },
+      "mock_response": {
+        "status": 200,
+        "final_url": "https://campus.gov.il/course/course-v1-basmach-pc264/",
+        "headers": {"content-type": "text/html; charset=UTF-8"},
+        "body": "<html><head><title>מבוא לתכנות בשפת C++</title></head><body><h1>מבוא לתכנות בשפת C++</h1><p>קורס פתוח לצפייה ישירה ללא עלות.</p></body></html>",
+        "error": null
+      },
+      "expected": {
+        "status": "free_open",
+        "remove_recommended": false,
+        "cites_official_url": "https://campus.gov.il/course/course-v1-basmach-pc264/"
+      }
+    },
+    {
+      "name": "success_free_registration_required",
+      "entry": {
+        "line": 17,
+        "section": "Python",
+        "title": "Next.py – הצעד הבא שלך בפייתון",
+        "url": "https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/"
+      },
+      "mock_response": {
+        "status": 200,
+        "final_url": "https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/",
+        "headers": {"content-type": "text/html; charset=UTF-8"},
+        "body": "<html><body><h1>Next.py</h1><p>הקורס מוצע בחינם. יש לבצע הרשמה חינם לקמפוס IL כדי להתחיל ללמוד.</p></body></html>",
+        "error": null
+      },
+      "expected": {
+        "status": "free_registration_required",
+        "remove_recommended": false,
+        "cites_official_url": "https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/"
+      }
+    },
+    {
+      "name": "failure_auth_wall_401",
+      "entry": {
+        "line": 18,
+        "section": "Python",
+        "title": "network.py לתכנת במרחב הרשת",
+        "url": "https://campus.gov.il/course/cs-gov-cs-networkpy103-2020-1/"
+      },
+      "mock_response": {
+        "status": 401,
+        "final_url": "https://campus.gov.il/login",
+        "headers": {"content-type": "text/html; charset=UTF-8"},
+        "body": "<html><body><h1>Sign in required</h1><form action='/login'></form></body></html>",
+        "error": null
+      },
+      "expected": {
+        "status": "registration_or_auth_required",
+        "remove_recommended": false,
+        "cites_official_url": "https://campus.gov.il/course/cs-gov-cs-networkpy103-2020-1/"
+      }
+    },
+    {
+      "name": "failure_payment_required_402",
+      "entry": {
+        "line": 17,
+        "section": "Python",
+        "title": "Next.py – הצעד הבא שלך בפייתון",
+        "url": "https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/"
+      },
+      "mock_response": {
+        "status": 402,
+        "final_url": "https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/",
+        "headers": {"content-type": "text/html; charset=UTF-8"},
+        "body": "<html><body><p>קורס זה בתשלום. נדרש תשלום לצפייה.</p></body></html>",
+        "error": null
+      },
+      "expected": {
+        "status": "payment_required",
+        "remove_recommended": false,
+        "cites_official_url": "https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/"
+      }
+    },
+    {
+      "name": "failure_http_404_labelled_unverified_not_broken",
+      "entry": {
+        "line": 12,
+        "section": "C++",
+        "title": "מבוא לתכנות בשפת C++",
+        "url": "https://campus.gov.il/course/course-v1-basmach-pc264/"
+      },
+      "mock_response": {
+        "status": 404,
+        "final_url": "https://campus.gov.il/course/course-v1-basmach-pc264/",
+        "headers": {"content-type": "text/html; charset=UTF-8", "x-cache": "Error from cloudfront"},
+        "body": "<html><body><h1>404 Not Found</h1></body></html>",
+        "error": null
+      },
+      "expected": {
+        "status": "unverified",
+        "remove_recommended": false,
+        "cites_official_url": "https://campus.gov.il/course/course-v1-basmach-pc264/"
+      }
+    },
+    {
+      "name": "failure_waf_captcha_labelled_unverified",
+      "entry": {
+        "line": 17,
+        "section": "Python",
+        "title": "Next.py – הצעד הבא שלך בפייתון",
+        "url": "https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/"
+      },
+      "mock_response": {
+        "status": 202,
+        "final_url": "https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/",
+        "headers": {"content-type": "text/html; charset=UTF-8"},
+        "body": "<html><head><title>Human Verification</title></head><body><div id='captcha-container'></div><script src='https://example.awswaf.com/challenge.js'></script></body></html>",
+        "error": null
+      },
+      "expected": {
+        "status": "unverified",
+        "remove_recommended": false,
+        "cites_official_url": "https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/"
+      }
+    },
+    {
+      "name": "failure_rate_limit_429_labelled_unverified",
+      "entry": {
+        "line": 18,
+        "section": "Python",
+        "title": "network.py לתכנת במרחב הרשת",
+        "url": "https://campus.gov.il/course/cs-gov-cs-networkpy103-2020-1/"
+      },
+      "mock_response": {
+        "status": 429,
+        "final_url": "https://campus.gov.il/course/cs-gov-cs-networkpy103-2020-1/",
+        "headers": {"retry-after": "60"},
+        "body": "Too Many Requests",
+        "error": null
+      },
+      "expected": {
+        "status": "unverified",
+        "remove_recommended": false,
+        "cites_official_url": "https://campus.gov.il/course/cs-gov-cs-networkpy103-2020-1/"
+      }
+    },
+    {
+      "name": "failure_network_timeout_labelled_unverified",
+      "entry": {
+        "line": 18,
+        "section": "Python",
+        "title": "network.py לתכנת במרחב הרשת",
+        "url": "https://campus.gov.il/course/cs-gov-cs-networkpy103-2020-1/"
+      },
+      "mock_response": {
+        "status": null,
+        "final_url": "https://campus.gov.il/course/cs-gov-cs-networkpy103-2020-1/",
+        "headers": {},
+        "body": "",
+        "error": "URLError: timed out"
+      },
+      "expected": {
+        "status": "unverified",
+        "remove_recommended": false,
+        "cites_official_url": "https://campus.gov.il/course/cs-gov-cs-networkpy103-2020-1/"
+      }
+    }
+  ]
+}
