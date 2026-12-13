@@ -1,0 +1,231 @@
+{
+  "task": "R10-T009",
+  "timestamp_utc": "2026-12-13T06:08:15.367879+00:00",
+  "tool_versions": {
+    "python": "3.14.7",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "git": "git version 2.54.0 (Apple Git-157)"
+  },
+  "source_file": "courses/free-courses-he.md",
+  "scoped_sections": [
+    "C++",
+    "Python"
+  ],
+  "selected_entries": [
+    {
+      "line": 12,
+      "section": "C++",
+      "title": "מבוא לתכנות בשפת C++",
+      "url": "https://campus.gov.il/course/course-v1-basmach-pc264/"
+    },
+    {
+      "line": 17,
+      "section": "Python",
+      "title": "Next.py – הצעד הבא שלך בפייתון",
+      "url": "https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/"
+    },
+    {
+      "line": 18,
+      "section": "Python",
+      "title": "network.py לתכנת במרחב הרשת",
+      "url": "https://campus.gov.il/course/cs-gov-cs-networkpy103-2020-1/"
+    }
+  ],
+  "all_passed": true,
+  "assertions": [
+    {
+      "name": "source_file_selected_entries_and_line_numbers",
+      "passed": true,
+      "expected": [
+        {
+          "line": 12,
+          "section": "C++",
+          "title": "מבוא לתכנות בשפת C++",
+          "url": "https://campus.gov.il/course/course-v1-basmach-pc264/"
+        },
+        {
+          "line": 17,
+          "section": "Python",
+          "title": "Next.py – הצעד הבא שלך בפייתון",
+          "url": "https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/"
+        },
+        {
+          "line": 18,
+          "section": "Python",
+          "title": "network.py לתכנת במרחב הרשת",
+          "url": "https://campus.gov.il/course/cs-gov-cs-networkpy103-2020-1/"
+        }
+      ],
+      "actual": [
+        {
+          "line": 12,
+          "section": "C++",
+          "title": "מבוא לתכנות בשפת C++",
+          "url": "https://campus.gov.il/course/course-v1-basmach-pc264/"
+        },
+        {
+          "line": 17,
+          "section": "Python",
+          "title": "Next.py – הצעד הבא שלך בפייתון",
+          "url": "https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/"
+        },
+        {
+          "line": 18,
+          "section": "Python",
+          "title": "network.py לתכנת במרחב הרשת",
+          "url": "https://campus.gov.il/course/cs-gov-cs-networkpy103-2020-1/"
+        }
+      ]
+    },
+    {
+      "name": "markdown_scoping_and_line_retention",
+      "passed": true,
+      "expected": {
+        "count": 3,
+        "lines": [
+          5,
+          10,
+          11
+        ],
+        "excluded_section_present": false
+      },
+      "actual": {
+        "count": 3,
+        "lines": [
+          5,
+          10,
+          11
+        ],
+        "excluded_section_present": false
+      }
+    },
+    {
+      "name": "success_free_open_course",
+      "passed": true,
+      "expected": {
+        "status": "free_open",
+        "remove_recommended": false,
+        "cites_official_url": "https://campus.gov.il/course/course-v1-basmach-pc264/"
+      },
+      "actual": {
+        "status": "free_open",
+        "remove_recommended": false,
+        "cites_official_url": "https://campus.gov.il/course/course-v1-basmach-pc264/",
+        "line": 12
+      },
+      "evidence": "HTTP 200 with no authentication or payment gate at https://campus.gov.il/course/course-v1-basmach-pc264/."
+    },
+    {
+      "name": "success_free_registration_required",
+      "passed": true,
+      "expected": {
+        "status": "free_registration_required",
+        "remove_recommended": false,
+        "cites_official_url": "https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/"
+      },
+      "actual": {
+        "status": "free_registration_required",
+        "remove_recommended": false,
+        "cites_official_url": "https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/",
+        "line": 17
+      },
+      "evidence": "Free registration required according to official resource https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/."
+    },
+    {
+      "name": "failure_auth_wall_401",
+      "passed": true,
+      "expected": {
+        "status": "registration_or_auth_required",
+        "remove_recommended": false,
+        "cites_official_url": "https://campus.gov.il/course/cs-gov-cs-networkpy103-2020-1/"
+      },
+      "actual": {
+        "status": "registration_or_auth_required",
+        "remove_recommended": false,
+        "cites_official_url": "https://campus.gov.il/course/cs-gov-cs-networkpy103-2020-1/",
+        "line": 18
+      },
+      "evidence": "Authentication or login wall detected (HTTP 401) at https://campus.gov.il/login."
+    },
+    {
+      "name": "failure_payment_required_402",
+      "passed": true,
+      "expected": {
+        "status": "payment_required",
+        "remove_recommended": false,
+        "cites_official_url": "https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/"
+      },
+      "actual": {
+        "status": "payment_required",
+        "remove_recommended": false,
+        "cites_official_url": "https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/",
+        "line": 17
+      },
+      "evidence": "Payment indicator detected at https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/."
+    },
+    {
+      "name": "failure_http_404_labelled_unverified_not_broken",
+      "passed": true,
+      "expected": {
+        "status": "unverified",
+        "remove_recommended": false,
+        "cites_official_url": "https://campus.gov.il/course/course-v1-basmach-pc264/"
+      },
+      "actual": {
+        "status": "unverified",
+        "remove_recommended": false,
+        "cites_official_url": "https://campus.gov.il/course/course-v1-basmach-pc264/",
+        "line": 12
+      },
+      "evidence": "HTTP 404 (Error from cloudfront) from https://campus.gov.il/course/course-v1-basmach-pc264/; unavailable resources are labelled unverified rather than free or broken."
+    },
+    {
+      "name": "failure_waf_captcha_labelled_unverified",
+      "passed": true,
+      "expected": {
+        "status": "unverified",
+        "remove_recommended": false,
+        "cites_official_url": "https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/"
+      },
+      "actual": {
+        "status": "unverified",
+        "remove_recommended": false,
+        "cites_official_url": "https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/",
+        "line": 17
+      },
+      "evidence": "Anti-bot / CAPTCHA verification gate encountered; labelled unverified, link retained."
+    },
+    {
+      "name": "failure_rate_limit_429_labelled_unverified",
+      "passed": true,
+      "expected": {
+        "status": "unverified",
+        "remove_recommended": false,
+        "cites_official_url": "https://campus.gov.il/course/cs-gov-cs-networkpy103-2020-1/"
+      },
+      "actual": {
+        "status": "unverified",
+        "remove_recommended": false,
+        "cites_official_url": "https://campus.gov.il/course/cs-gov-cs-networkpy103-2020-1/",
+        "line": 18
+      },
+      "evidence": "HTTP 429 from https://campus.gov.il/course/cs-gov-cs-networkpy103-2020-1/; unavailable resources are labelled unverified rather than free or broken."
+    },
+    {
+      "name": "failure_network_timeout_labelled_unverified",
+      "passed": true,
+      "expected": {
+        "status": "unverified",
+        "remove_recommended": false,
+        "cites_official_url": "https://campus.gov.il/course/cs-gov-cs-networkpy103-2020-1/"
+      },
+      "actual": {
+        "status": "unverified",
+        "remove_recommended": false,
+        "cites_official_url": "https://campus.gov.il/course/cs-gov-cs-networkpy103-2020-1/",
+        "line": 18
+      },
+      "evidence": "Automated request failed (URLError: timed out); labelled unverified, link retained."
+    }
+  ]
+}

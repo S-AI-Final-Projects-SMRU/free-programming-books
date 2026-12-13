@@ -1,0 +1,93 @@
+{
+  "description": "Offline fixtures for R10-T007 failure classification",
+  "cases": [
+    {
+      "id": "http-200",
+      "url": "https://sites.google.com/nptel.iitm.ac.in/translated-ebook/telugu",
+      "line": 12,
+      "head_status": 200,
+      "get_status": null,
+      "error": null,
+      "manually_confirmed_missing": false,
+      "expected_label": "success",
+      "expected_recommend_removal": false
+    },
+    {
+      "id": "http-404-unconfirmed",
+      "url": "https://example.invalid/missing-unconfirmed",
+      "line": 17,
+      "head_status": 404,
+      "get_status": 404,
+      "error": null,
+      "manually_confirmed_missing": false,
+      "expected_label": "missing_resource",
+      "expected_recommend_removal": false
+    },
+    {
+      "id": "http-404-confirmed",
+      "url": "https://example.invalid/missing-confirmed",
+      "line": 17,
+      "head_status": 404,
+      "get_status": 404,
+      "error": null,
+      "manually_confirmed_missing": true,
+      "expected_label": "missing_resource",
+      "expected_recommend_removal": true
+    },
+    {
+      "id": "http-429",
+      "url": "https://www.youtube.com/playlist?list=PLz8gl4BEGkEGYXNZrIRHJUSoxS_FPBrDy",
+      "line": 22,
+      "head_status": 429,
+      "get_status": null,
+      "error": null,
+      "manually_confirmed_missing": false,
+      "expected_label": "rate_limited",
+      "expected_recommend_removal": false
+    },
+    {
+      "id": "http-403",
+      "url": "https://www.computerintelugu.com/2012/11/cmenu.html",
+      "line": 17,
+      "head_status": 403,
+      "get_status": null,
+      "error": null,
+      "manually_confirmed_missing": false,
+      "expected_label": "forbidden",
+      "expected_recommend_removal": false
+    },
+    {
+      "id": "head-405-get-200",
+      "url": "https://www.computerintelugu.com/2012/11/cmenu.html",
+      "line": 17,
+      "head_status": 405,
+      "get_status": 200,
+      "error": null,
+      "manually_confirmed_missing": false,
+      "expected_label": "success_get_fallback",
+      "expected_recommend_removal": false
+    },
+    {
+      "id": "timeout",
+      "url": "https://sites.google.com/nptel.iitm.ac.in/translated-ebook/telugu",
+      "line": 12,
+      "head_status": null,
+      "get_status": null,
+      "error": "timeout",
+      "manually_confirmed_missing": false,
+      "expected_label": "timeout",
+      "expected_recommend_removal": false
+    },
+    {
+      "id": "dns-failure",
+      "url": "https://nonexistent.example.invalid/resource",
+      "line": 12,
+      "head_status": null,
+      "get_status": null,
+      "error": "dns_failure",
+      "manually_confirmed_missing": false,
+      "expected_label": "dns_failure",
+      "expected_recommend_removal": false
+    }
+  ]
+}
