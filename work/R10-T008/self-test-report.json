@@ -1,0 +1,356 @@
+{
+  "task": "R10-T008",
+  "timestamp_utc": "2026-12-12T20:42:38.636682+00:00",
+  "tool_versions": {
+    "python": "3.14.7",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O"
+  },
+  "target_file": "more/free-programming-interactive-tutorials-ru.md",
+  "selected_entries": [
+    {
+      "line": 14,
+      "section": "Веб-разработка",
+      "title": "Учитесь веб-разработке бесплатно!",
+      "url": "http://codenamecrud.ru"
+    },
+    {
+      "line": 15,
+      "section": "Веб-разработка",
+      "title": "Open source воркшопы",
+      "url": "https://nodeschool.io/ru"
+    },
+    {
+      "line": 20,
+      "section": "Облачные вычисления",
+      "title": "Microsoft Certified: Azure Fundamentals",
+      "url": "https://docs.microsoft.com/ru-ru/learn/certifications/azure-fundamentals/"
+    }
+  ],
+  "source_validation": {
+    "valid": true,
+    "entries": [
+      {
+        "line": 14,
+        "section": "Веб-разработка",
+        "title": "Учитесь веб-разработке бесплатно!",
+        "url": "http://codenamecrud.ru",
+        "suffix": "",
+        "raw": "* [Учитесь веб-разработке бесплатно!](http://codenamecrud.ru)"
+      },
+      {
+        "line": 15,
+        "section": "Веб-разработка",
+        "title": "Open source воркшопы",
+        "url": "https://nodeschool.io/ru",
+        "suffix": "",
+        "raw": "* [Open source воркшопы](https://nodeschool.io/ru)"
+      },
+      {
+        "line": 20,
+        "section": "Облачные вычисления",
+        "title": "Microsoft Certified: Azure Fundamentals",
+        "url": "https://docs.microsoft.com/ru-ru/learn/certifications/azure-fundamentals/",
+        "suffix": " - Microsoft",
+        "raw": "* [Microsoft Certified: Azure Fundamentals](https://docs.microsoft.com/ru-ru/learn/certifications/azure-fundamentals/) - Microsoft"
+      }
+    ],
+    "errors": [],
+    "proposed_order_by_section": {
+      "Веб-разработка": [
+        "Учитесь веб-разработке бесплатно!",
+        "Open source воркшопы"
+      ],
+      "Облачные вычисления": [
+        "Microsoft Certified: Azure Fundamentals"
+      ]
+    }
+  },
+  "fixture_results": [
+    {
+      "id": "valid-selected-subset",
+      "description": "Valid Russian and English entries with proper spacing, heading hierarchy, and Russian collation order",
+      "passed": true,
+      "errors": [],
+      "proposed_order_by_section": {
+        "Веб-разработка": [
+          "Учитесь веб-разработке бесплатно!",
+          "Open source воркшопы"
+        ],
+        "Облачные вычисления": [
+          "Microsoft Certified: Azure Fundamentals"
+        ]
+      }
+    },
+    {
+      "id": "malformed-space-in-link",
+      "description": "Malformed Markdown link with space between ] and ( on line 9",
+      "passed": true,
+      "errors": [
+        {
+          "line": 9,
+          "code": "MALFORMED_LINK",
+          "message": "Do not put spaces between ']' and '(' in Markdown links."
+        }
+      ],
+      "proposed_order_by_section": {
+        "Веб-разработка": [
+          "Учитесь веб-разработке бесплатно!"
+        ]
+      }
+    },
+    {
+      "id": "malformed-heading-hierarchy",
+      "description": "Subsection #### used without parent ### or invalid ## heading on line 6",
+      "passed": true,
+      "errors": [
+        {
+          "line": 6,
+          "code": "INVALID_HEADING_LEVEL",
+          "message": "Heading level 2 is not allowed; use ### for sections or #### for subsections."
+        },
+        {
+          "line": 8,
+          "code": "LINK_SPACING",
+          "message": "Expected 0 empty lines between consecutive links, found 1."
+        }
+      ],
+      "proposed_order_by_section": {}
+    },
+    {
+      "id": "out-of-order-entries",
+      "description": "Latin entry placed before Cyrillic entry in Веб-разработка section (violates Russian collation order)",
+      "passed": true,
+      "errors": [
+        {
+          "line": 9,
+          "code": "OUT_OF_ORDER",
+          "message": "Entry 'Учитесь веб-разработке бесплатно!' on line 9 is out of order after 'Open source воркшопы' (line 8) under Russian collation."
+        }
+      ],
+      "proposed_order_by_section": {
+        "Веб-разработка": [
+          "Учитесь веб-разработке бесплатно!",
+          "Open source воркшопы"
+        ]
+      }
+    },
+    {
+      "id": "bad-section-spacing",
+      "description": "Only 1 empty line instead of 2 before ### Облачные вычисления on line 11",
+      "passed": true,
+      "errors": [
+        {
+          "line": 11,
+          "code": "SECTION_SPACING",
+          "message": "Expected 2 empty lines before ### Облачные вычисления, found 1."
+        }
+      ],
+      "proposed_order_by_section": {
+        "Веб-разработка": [
+          "Учитесь веб-разработке бесплатно!"
+        ],
+        "Облачные вычисления": [
+          "Microsoft Certified: Azure Fundamentals"
+        ]
+      }
+    }
+  ],
+  "assertions": [
+    {
+      "name": "source_file_valid",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "name": "source_selected_entries_preserved",
+      "expected": [
+        [
+          14,
+          "Веб-разработка",
+          "Учитесь веб-разработке бесплатно!",
+          "http://codenamecrud.ru"
+        ],
+        [
+          15,
+          "Веб-разработка",
+          "Open source воркшопы",
+          "https://nodeschool.io/ru"
+        ],
+        [
+          20,
+          "Облачные вычисления",
+          "Microsoft Certified: Azure Fundamentals",
+          "https://docs.microsoft.com/ru-ru/learn/certifications/azure-fundamentals/"
+        ]
+      ],
+      "actual": [
+        [
+          14,
+          "Веб-разработка",
+          "Учитесь веб-разработке бесплатно!",
+          "http://codenamecrud.ru"
+        ],
+        [
+          15,
+          "Веб-разработка",
+          "Open source воркшопы",
+          "https://nodeschool.io/ru"
+        ],
+        [
+          20,
+          "Облачные вычисления",
+          "Microsoft Certified: Azure Fundamentals",
+          "https://docs.microsoft.com/ru-ru/learn/certifications/azure-fundamentals/"
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "name": "fixture:valid-selected-subset",
+      "expected": {
+        "valid": true,
+        "error_lines": [],
+        "error_codes": []
+      },
+      "actual": {
+        "valid": true,
+        "error_lines": [],
+        "error_codes": [],
+        "proposed_order_by_section": {
+          "Веб-разработка": [
+            "Учитесь веб-разработке бесплатно!",
+            "Open source воркшопы"
+          ],
+          "Облачные вычисления": [
+            "Microsoft Certified: Azure Fundamentals"
+          ]
+        }
+      },
+      "passed": true
+    },
+    {
+      "name": "fixture:malformed-space-in-link",
+      "expected": {
+        "valid": false,
+        "error_lines": [
+          9
+        ],
+        "error_codes": [
+          "MALFORMED_LINK"
+        ]
+      },
+      "actual": {
+        "valid": false,
+        "error_lines": [
+          9
+        ],
+        "error_codes": [
+          "MALFORMED_LINK"
+        ],
+        "proposed_order_by_section": {
+          "Веб-разработка": [
+            "Учитесь веб-разработке бесплатно!"
+          ]
+        }
+      },
+      "passed": true
+    },
+    {
+      "name": "fixture:malformed-heading-hierarchy",
+      "expected": {
+        "valid": false,
+        "error_lines": [
+          6
+        ],
+        "error_codes": [
+          "INVALID_HEADING_LEVEL"
+        ]
+      },
+      "actual": {
+        "valid": false,
+        "error_lines": [
+          6,
+          8
+        ],
+        "error_codes": [
+          "INVALID_HEADING_LEVEL",
+          "LINK_SPACING"
+        ],
+        "proposed_order_by_section": {}
+      },
+      "passed": true
+    },
+    {
+      "name": "fixture:out-of-order-entries",
+      "expected": {
+        "valid": false,
+        "error_lines": [
+          9
+        ],
+        "error_codes": [
+          "OUT_OF_ORDER"
+        ]
+      },
+      "actual": {
+        "valid": false,
+        "error_lines": [
+          9
+        ],
+        "error_codes": [
+          "OUT_OF_ORDER"
+        ],
+        "proposed_order_by_section": {
+          "Веб-разработка": [
+            "Учитесь веб-разработке бесплатно!",
+            "Open source воркшопы"
+          ]
+        }
+      },
+      "passed": true
+    },
+    {
+      "name": "fixture:bad-section-spacing",
+      "expected": {
+        "valid": false,
+        "error_lines": [
+          11
+        ],
+        "error_codes": [
+          "SECTION_SPACING"
+        ]
+      },
+      "actual": {
+        "valid": false,
+        "error_lines": [
+          11
+        ],
+        "error_codes": [
+          "SECTION_SPACING"
+        ],
+        "proposed_order_by_section": {
+          "Веб-разработка": [
+            "Учитесь веб-разработке бесплатно!"
+          ],
+          "Облачные вычисления": [
+            "Microsoft Certified: Azure Fundamentals"
+          ]
+        }
+      },
+      "passed": true
+    },
+    {
+      "name": "no_removal_on_single_failure",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "name": "failing_assertion_nonzero_exit",
+      "expected": "returncode != 0",
+      "actual": 1,
+      "passed": true
+    }
+  ],
+  "all_passed": true
+}

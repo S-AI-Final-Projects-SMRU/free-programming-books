@@ -1,0 +1,35 @@
+[
+  {
+    "line": 12,
+    "section": "C++",
+    "title": "מבוא לתכנות בשפת C++",
+    "official_url": "https://campus.gov.il/course/course-v1-basmach-pc264/",
+    "final_url": "https://campus.gov.il/course/course-v1-basmach-pc264/",
+    "http_status": null,
+    "status": "unverified",
+    "evidence": "Automated request failed (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>); labelled unverified, link retained.",
+    "remove_recommended": false
+  },
+  {
+    "line": 17,
+    "section": "Python",
+    "title": "Next.py – הצעד הבא שלך בפייתון",
+    "official_url": "https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/",
+    "final_url": "https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/",
+    "http_status": null,
+    "status": "unverified",
+    "evidence": "Automated request failed (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>); labelled unverified, link retained.",
+    "remove_recommended": false
+  },
+  {
+    "line": 18,
+    "section": "Python",
+    "title": "network.py לתכנת במרחב הרשת",
+    "official_url": "https://campus.gov.il/course/cs-gov-cs-networkpy103-2020-1/",
+    "final_url": "https://campus.gov.il/course/cs-gov-cs-networkpy103-2020-1/",
+    "http_status": null,
+    "status": "unverified",
+    "evidence": "Automated request failed (URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>); labelled unverified, link retained.",
+    "remove_recommended": false
+  }
+]
