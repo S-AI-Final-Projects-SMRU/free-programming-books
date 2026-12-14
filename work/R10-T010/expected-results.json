@@ -1,0 +1,16 @@
+{
+  "expected_passed": true,
+  "expected_total_checks": 11,
+  "expected_entry_count": 3,
+  "expected_lines": [
+    19,
+    20,
+    25
+  ],
+  "expected_classifications": {
+    "19": "verified_ok",
+    "20": "verified_ok",
+    "25": "verified_ok"
+  },
+  "expected_failure_case_remove_recommended": false
+}

@@ -1,0 +1,7 @@
+Source file: books/free-programming-books-el.md (lines 17-25)
+Scoped sections: C, C\#
+Selected entries:
+- Line 19: Διαδικαστικός προγραμματισμός | before: https://repository.kallipos.gr/bitstream/11419/1346/3/00_master%20document_KOY.pdf -> after: https://repository.kallipos.gr/handle/11419/1346
+- Line 20: Μια σύγχρονη προσέγγιση στη γλώσσα C | https://repository.kallipos.gr/handle/11419/11683
+- Line 25: Επίλυση προβλημάτων με τη γλώσσα C# | https://repository.kallipos.gr/handle/11419/9349
+Fixtures: tools/course_checks/fixtures/r10-t010/fixtures.json
